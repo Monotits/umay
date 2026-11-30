@@ -1,7 +1,7 @@
 {
   "about/index.html": {
-    "sha256": "d36b5da523585be037c7ed86749fb9ed9d50f81a765e09d730b24096c2b1c38c",
-    "lastmod": "2026-11-21"
+    "sha256": "dab84b22fec8bc0cba9b83d2b3389c0ee6e4292f059922718d888b7fff9b140b",
+    "lastmod": "2026-11-30"
   },
   "blog/building-the-ultimate-meme-maker.html": {
     "sha256": "592fa8406ddf23a4cf2431a6ef7cb1fd870d1db93879f0fd5fab2eff1243f61f",
@@ -152,12 +152,12 @@
     "lastmod": "2026-11-21"
   },
   "guides/index.html": {
-    "sha256": "436f78695f9048c954335fca6413f5c9990801c48ad6e64a363b5fc584e2fe70",
-    "lastmod": "2026-11-21"
+    "sha256": "969672fef5a3ac21b1f44ea2ce8ab30939ca5a46ef5636f5397e0c16cbff9c0c",
+    "lastmod": "2026-11-30"
   },
   "guides/mac-homekit-hub/index.html": {
-    "sha256": "e90f52ef9e7f60830eeadb0a0c24ca4858e6a843f6d9247fd0e075b8309cf651",
-    "lastmod": "2026-11-21"
+    "sha256": "66bc8cb1f75aaf6ffbebc20481e71237fed56b5d84e8815718499f73452ecc09",
+    "lastmod": "2026-11-30"
   },
   "guides/personality-test-without-email/index.html": {
     "sha256": "350e087dbd14bdff2715cf31e94e99e1062fdba9d8e7d0c9410158bd9f7e4201",
@@ -232,8 +232,8 @@
     "lastmod": "2026-11-12"
   },
   "index.html": {
-    "sha256": "8ae601fee1a40d90ecf86060c1ded29a3a24eee1fd8073cded0af60c406ff033",
-    "lastmod": "2026-11-21"
+    "sha256": "ef1653e245c6885b2974e91de6d5ce67d9de5cab02eeb788572922a33117698d",
+    "lastmod": "2026-11-30"
   },
   "mindtype/index.html": {
     "sha256": "b630581ad46e9d2e75ae23f6dae60988196a56924a462cdf2897650bc322df01",
@@ -244,8 +244,8 @@
     "lastmod": "2026-11-21"
   },
   "pulsehome/index.html": {
-    "sha256": "a38d9383db909f53920eb4f771e3cc0eefc22b6b9fd64894027758d8c3a518ff",
-    "lastmod": "2026-11-21"
+    "sha256": "248bb25b844b5acf97be30e943ac1c71c7531d69581be92121207f1df2b300bd",
+    "lastmod": "2026-11-30"
   },
   "shadowart/index.html": {
     "sha256": "7485f37716f5910b63a6f4484a79ae2039767e3ac4f49c62f9b26f689be1da66",
