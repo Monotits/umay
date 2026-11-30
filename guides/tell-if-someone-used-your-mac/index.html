@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Tell If Someone Used Your Mac While You Were Away | umay.dev</title>
+  <meta name="description" content="Check Recent Items, login and wake history in Terminal, and recently changed files to see if someone used your Mac, then prevent it with a password, quick lock and a presence alert." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://umay.dev/guides/tell-if-someone-used-your-mac/" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/css/umay.css" />
+  <link rel="stylesheet" href="/css/discovery.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="umay.dev" />
+  <meta property="og:title" content="How to Tell If Someone Used Your Mac While You Were Away" />
+  <meta property="og:description" content="Check Recent Items, login and wake history in Terminal, and recently changed files to see if someone used your Mac, then prevent it with a password, quick lock and a presence alert." />
+  <meta property="og:url" content="https://umay.dev/guides/tell-if-someone-used-your-mac/" />
+  <meta property="og:image" content="https://umay.dev/assets/og/pulseguard.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@yumaydev" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Tell If Someone Used Your Mac While You Were Away",
+  "description": "Check Recent Items, login and wake history in Terminal, and recently changed files to see if someone used your Mac, then prevent it with a password, quick lock and a presence alert.",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://umay.dev/guides/tell-if-someone-used-your-mac/",
+  "author": {
+    "@type": "Person",
+    "name": "Buğra Günay",
+    "url": "https://umay.dev/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "umay.dev",
+    "url": "https://umay.dev/"
+  },
+  "image": "https://umay.dev/assets/Pulse/Guard/guard_02_menubar.png"
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Apps",
+      "item": "https://umay.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://umay.dev/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Tell If Someone Used Your Mac While You Were Away",
+      "item": "https://umay.dev/guides/tell-if-someone-used-your-mac/"
+    }
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How can I see if someone used my Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check Apple menu → Recent Items, Finder Recents, browser history, and run last and pmset -g log in Terminal for login and wake times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see when my Mac was woken from sleep?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In Terminal, run pmset -g log and look for Wake entries with their times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I stop others using my Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Require a password immediately after sleep, lock the screen with Control-Command-Q, enable FileVault and give others a separate account."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <nav class="discovery-nav" aria-label="Main navigation"><a href="/">umay.dev</a><a href="/#products">Apps</a><a href="/guides/">Guides</a><a href="/blog/">Product stories</a><a href="/about/">About</a></nav>
+  <main class="editorial"><a href="/guides/">All guides</a>
+<h1>How to Tell If Someone Used Your Mac While You Were Away</h1><p class="byline">By <a href="/about/">Buğra Günay</a>, maker of Pulse Guard</p>
+<p class="lead">Check Recent Items, login and wake history in Terminal, and recently changed files to see if someone used your Mac, then prevent it with a password, quick lock and a presence alert.</p><p>If you suspect someone used your Mac, a few built-in places show recent activity. None of them is perfect, but together they give a good picture.</p><h2>1. Recent Items</h2><p>Open the Apple menu → Recent Items to see recently opened apps, documents and servers. In Finder, the Recents sidebar item lists recently opened files.</p><h2>2. Login and wake history</h2><p>Open Terminal and run <code>last</code> to list recent login sessions with times. To see when the Mac woke from sleep, run <code>pmset -g log | grep -e " Wake "</code>. A wake at a time you were away is a strong hint.</p><h2>3. Browser history</h2><p>Check history in each browser (Safari: History → Show All History). Someone may have used a private window, which leaves no history.</p><h2>4. Recently modified files</h2><p>In Finder, search your Mac, then sort by Date Modified to see what changed recently.</p><h2>Prevent it next time</h2><ul><li>Require a password immediately after sleep or screen saver in System Settings → Lock Screen.</li><li>Lock quickly with Control-Command-Q when you step away.</li><li>Use a separate guest or standard account for others.</li><li>Turn on FileVault so a powered-off Mac cannot be read.</li></ul><h2>Know when someone is in the room</h2><p><a href="/pulseguard/">Pulse Guard</a> runs in the menu bar, watches WiFi signal changes after calibrating your empty room and lists nearby Bluetooth devices, so you get an alert, on your iPhone too with Pulse Companion, if someone comes near your desk while you are away. No camera, and data stays on the Mac.</p><figure><img src="/assets/optimized/guard-02-menubar-cff33fb507ad-640.webp" alt="Pulse Guard watches the room from the Mac&#x27;s menu bar." loading="lazy" srcset="/assets/optimized/guard-02-menubar-cff33fb507ad-320.webp 320w, /assets/optimized/guard-02-menubar-cff33fb507ad-640.webp 640w, /assets/optimized/guard-02-menubar-cff33fb507ad-960.webp 960w" sizes="(max-width: 600px) 220px, 320px" width="640" height="400" decoding="async" /><figcaption>Pulse Guard watches the room from the Mac&#x27;s menu bar.</figcaption></figure><h2>Frequently asked questions</h2><details open><summary>How can I see if someone used my Mac?</summary><p>Check Apple menu → Recent Items, Finder Recents, browser history, and run last and pmset -g log in Terminal for login and wake times.</p></details><details open><summary>Can I see when my Mac was woken from sleep?</summary><p>Yes. In Terminal, run pmset -g log and look for Wake entries with their times.</p></details><details open><summary>How do I stop others using my Mac?</summary><p>Require a password immediately after sleep, lock the screen with Control-Command-Q, enable FileVault and give others a separate account.</p></details>
+<aside class="discovery-panel"><h2>Try Pulse Guard</h2><p>Monitor WiFi signal changes and nearby Bluetooth devices on your Mac with Pulse Guard. Calibrate your room and adjust alerts without adding a camera.</p><p><a href="/pulseguard/">Explore Pulse Guard, features and pricing</a></p><a class="store-link" href="https://apps.apple.com/app/pulse-guard-home-security/id6760119180?mt=12&amp;pt=122335453&amp;ct=web-guide-tell-if-someone-used-your-mac" data-goatcounter-click="appstore-pulseguard" data-goatcounter-title="/guides/tell-if-someone-used-your-mac/">View on App Store</a></aside></main>
+  <footer class="discovery-nav"><a href="/">All apps by umay.dev</a><a href="/about/">About the developer</a><a href="mailto:experlercom@gmail.com">Contact &amp; support</a></footer>
+<!-- analytics:start --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "78b70c3491364f68a80c8d51408c56d0"}'></script><script data-goatcounter="https://yumay.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- analytics:end -->
+</body>
+</html>

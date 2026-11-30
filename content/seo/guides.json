@@ -688,5 +688,166 @@
         "Yes. Cinegrade applies the same looks to photos and videos."
       ]
     ]
+  },
+  {
+    "slug": "homepod-vs-apple-tv-home-hub",
+    "product": "pulsehome",
+    "title": "HomePod vs Apple TV as a HomeKit Home Hub: Which Is Better?",
+    "description": "Compare HomePod, HomePod mini and Apple TV as HomeKit home hubs: Thread support, connection type, placement and reliability, plus what to do with more than one hub.",
+    "image": "assets/Pulse/Home/home_02_settings.png",
+    "caption": "Pulse Home can run extra automations from a Mac at home.",
+    "body": "<p>Both HomePod and Apple TV can be your HomeKit home hub. The hub keeps accessories reachable when you are away, lets others in your home control them and runs most automations. Which one is better depends on your home.</p><h2>Apple TV</h2><ul><li>Can use Ethernet on models with an Ethernet port, which is the most stable connection for a hub.</li><li>Apple TV 4K models from 2021 onward include a Thread border router; the 2022 Wi-Fi-only model does not.</li><li>Usually sits by the TV, which may be far from accessories in other rooms.</li></ul><h2>HomePod and HomePod mini</h2><ul><li>Wi-Fi only.</li><li>HomePod mini and HomePod (2nd generation) are Thread border routers.</li><li>Easy to place centrally, closer to accessories.</li></ul><h2>Which to choose</h2><ul><li>Have an Apple TV with Ethernet: it is usually the most reliable primary hub.</li><li>Using Thread accessories: make sure at least one Thread border router is in range; a HomePod mini in another room helps.</li><li>Large home: several hubs are fine. Home picks one as the active hub and the others take over if it goes offline.</li></ul><h2>Check which hub is active</h2><p>In the Home app, open Home Settings → Home Hubs &amp; Bridges. The connected hub is marked as the active one; the others show as standby.</p><h2>What about a Mac?</h2><p>A Mac cannot be a home hub, but it can still run automations of its own. <a href=\"/pulsehome/\">Pulse Home</a> runs rules locally on a Mac that stays at home, with presence and geofence triggers, HomeKit actions and webhooks. See <a href=\"/guides/mac-homekit-hub/\">which devices can be a HomeKit hub</a>.</p>",
+    "faq": [
+      [
+        "Is Apple TV or HomePod better as a home hub?",
+        "An Apple TV on Ethernet is usually the most reliable. A HomePod mini is cheaper, easy to place centrally and supports Thread."
+      ],
+      [
+        "Can I have more than one HomeKit hub?",
+        "Yes. One acts as the active hub and the others stay on standby and take over if it goes offline."
+      ],
+      [
+        "Does HomePod mini work as a Thread border router?",
+        "Yes. HomePod mini and HomePod (2nd generation) act as Thread border routers."
+      ]
+    ]
+  },
+  {
+    "slug": "homekit-no-response-fix",
+    "product": "pulsehome",
+    "title": "HomeKit \"No Response\": How to Fix Accessories That Stop Responding",
+    "description": "Why HomeKit accessories show No Response and how to fix it: power, Wi-Fi band, Thread border router, the home hub, bridges and when to reset and re-add the accessory.",
+    "image": "assets/Pulse/Home/home_03_rules.png",
+    "caption": "Unresponsive accessories also break automations that use them.",
+    "body": "<p>\"No Response\" in the Home app means your iPhone or home hub cannot reach the accessory. It also breaks any automation that uses it. Work through these steps in order.</p><h2>1. Check power</h2><p>Make sure the accessory is powered and, for smart bulbs, that the wall switch is on. Battery accessories may simply need new batteries.</p><h2>2. Restart the accessory and your router</h2><p>Power-cycle the accessory. If several accessories show No Response at once, restart the Wi-Fi router.</p><h2>3. Check the Wi-Fi band</h2><p>Many Wi-Fi accessories only work on 2.4 GHz. If your router combines bands or uses band steering, the accessory may struggle to connect; check its manufacturer's guidance.</p><h2>4. Check Thread accessories</h2><p>Thread accessories need a Thread border router in range, such as a HomePod mini or a recent Apple TV 4K. Add one closer to the accessory if needed.</p><h2>5. Check the home hub</h2><p>In Home Settings → Home Hubs &amp; Bridges, make sure a hub shows as Connected. Restart it if not.</p><h2>6. Check bridges</h2><p>Accessories behind a bridge (Hue, Aqara and others) depend on it. Restart the bridge and update its firmware in the manufacturer's app.</p><h2>7. Update firmware and iOS</h2><p>Update the accessory, the hub and your iPhone. Version mismatches cause many connection problems.</p><h2>8. Remove and re-add</h2><p>As a last step, remove the accessory from the Home app, reset it as the manufacturer describes and add it again. You will need to rebuild automations that used it.</p><h2>Automations that keep failing</h2><p>See <a href=\"/guides/homekit-automation-not-working/\">HomeKit automation not working</a> for automation-specific fixes, or run rules from a Mac at home with <a href=\"/pulsehome/\">Pulse Home</a>.</p>",
+    "faq": [
+      [
+        "What does No Response mean in HomeKit?",
+        "The Home app cannot reach the accessory, usually because of power, Wi-Fi, Thread, the home hub or a bridge."
+      ],
+      [
+        "Why do my HomeKit accessories keep going No Response?",
+        "Common causes are a weak Wi-Fi signal or the wrong Wi-Fi band, no Thread border router in range, an offline hub or bridge, or outdated firmware."
+      ],
+      [
+        "Do I need to re-add an accessory that says No Response?",
+        "Only as a last resort, after checking power, network, hub and firmware."
+      ]
+    ]
+  },
+  {
+    "slug": "homekit-automation-ideas",
+    "product": "pulsehome",
+    "title": "15 Useful HomeKit Automation Ideas (and How to Set Them Up)",
+    "description": "Practical HomeKit automation ideas for arriving, leaving, mornings, nights and security, with the trigger to use for each and how to extend them with a Mac and webhooks.",
+    "image": "assets/Pulse/Home/home_04_rulebuilder.png",
+    "caption": "Pulse Home's rule builder combines triggers, conditions, delays and actions.",
+    "body": "<p>Good automations remove a small daily task without surprising anyone. Here are ideas that work well, grouped by trigger. Most need a home hub.</p><h2>Arriving home</h2><ol><li>Turn on entry lights when the first person arrives after sunset.</li><li>Set the thermostat to a comfortable temperature when someone is on the way home.</li><li>Unlock is best left manual; instead, send yourself a notification when the door unlocks.</li></ol><h2>Leaving home</h2><ol start=\"4\"><li>Turn off all lights when the last person leaves.</li><li>Lower heating or cooling when no one is home.</li><li>Get a notification if a door or window sensor is open after everyone leaves.</li></ol><h2>Morning</h2><ol start=\"7\"><li>Fade bedroom lights up at your alarm time on weekdays.</li><li>Turn on the coffee maker's smart plug at a set time.</li><li>Open smart blinds at sunrise.</li></ol><h2>Night</h2><ol start=\"10\"><li>A \"Good Night\" scene that turns off lights, locks the door and lowers the temperature.</li><li>Turn on a dim hallway light when a motion sensor triggers at night.</li><li>Turn off a TV plug at a fixed late hour.</li></ol><h2>Security and awareness</h2><ol start=\"13\"><li>Flash a light if a leak sensor detects water.</li><li>Notify you if motion is detected while everyone is away.</li><li>Turn lights on and off in the evening while you are on holiday.</li></ol><h2>Go further with a Mac</h2><p>HomeKit's built-in triggers are limited to time, location, accessories and sensors. <a href=\"/pulsehome/\">Pulse Home</a> runs extra rules on a Mac at home: WiFi presence or geofence triggers, conditions and delays, HomeKit actions and webhooks to Home Assistant, Node-RED or IFTTT for devices outside HomeKit. See <a href=\"/guides/homekit-automation-arrive-leave-mac/\">arrive and leave automations with a Mac</a>.</p>",
+    "faq": [
+      [
+        "What are good HomeKit automations?",
+        "Lights on when you arrive after sunset, everything off when the last person leaves, a morning light fade, a Good Night scene and alerts from leak or open-door sensors."
+      ],
+      [
+        "Do HomeKit automations need a hub?",
+        "Most do. An Apple TV or HomePod at home runs them even when your iPhone is away."
+      ],
+      [
+        "Can HomeKit trigger a webhook?",
+        "Not directly from the Home app. Shortcuts or an app like Pulse Home on a Mac can send webhooks as part of a rule."
+      ]
+    ]
+  },
+  {
+    "slug": "tell-if-someone-used-your-mac",
+    "product": "pulseguard",
+    "title": "How to Tell If Someone Used Your Mac While You Were Away",
+    "description": "Check Recent Items, login and wake history in Terminal, and recently changed files to see if someone used your Mac, then prevent it with a password, quick lock and a presence alert.",
+    "image": "assets/Pulse/Guard/guard_02_menubar.png",
+    "caption": "Pulse Guard watches the room from the Mac's menu bar.",
+    "body": "<p>If you suspect someone used your Mac, a few built-in places show recent activity. None of them is perfect, but together they give a good picture.</p><h2>1. Recent Items</h2><p>Open the Apple menu → Recent Items to see recently opened apps, documents and servers. In Finder, the Recents sidebar item lists recently opened files.</p><h2>2. Login and wake history</h2><p>Open Terminal and run <code>last</code> to list recent login sessions with times. To see when the Mac woke from sleep, run <code>pmset -g log | grep -e \" Wake \"</code>. A wake at a time you were away is a strong hint.</p><h2>3. Browser history</h2><p>Check history in each browser (Safari: History → Show All History). Someone may have used a private window, which leaves no history.</p><h2>4. Recently modified files</h2><p>In Finder, search your Mac, then sort by Date Modified to see what changed recently.</p><h2>Prevent it next time</h2><ul><li>Require a password immediately after sleep or screen saver in System Settings → Lock Screen.</li><li>Lock quickly with Control-Command-Q when you step away.</li><li>Use a separate guest or standard account for others.</li><li>Turn on FileVault so a powered-off Mac cannot be read.</li></ul><h2>Know when someone is in the room</h2><p><a href=\"/pulseguard/\">Pulse Guard</a> runs in the menu bar, watches WiFi signal changes after calibrating your empty room and lists nearby Bluetooth devices, so you get an alert, on your iPhone too with Pulse Companion, if someone comes near your desk while you are away. No camera, and data stays on the Mac.</p>",
+    "faq": [
+      [
+        "How can I see if someone used my Mac?",
+        "Check Apple menu → Recent Items, Finder Recents, browser history, and run last and pmset -g log in Terminal for login and wake times."
+      ],
+      [
+        "Can I see when my Mac was woken from sleep?",
+        "Yes. In Terminal, run pmset -g log and look for Wake entries with their times."
+      ],
+      [
+        "How do I stop others using my Mac?",
+        "Require a password immediately after sleep, lock the screen with Control-Command-Q, enable FileVault and give others a separate account."
+      ]
+    ]
+  },
+  {
+    "slug": "nash-equilibrium-explained",
+    "product": "mindtype",
+    "title": "Nash Equilibrium Explained Simply, With Examples",
+    "description": "What a Nash equilibrium is in plain language, how to find one in a payoff table, examples from the Prisoner's Dilemma and everyday life, and why equilibrium is not always the best outcome.",
+    "image": "assets/TypeMind/MindType_AppStore_03.png",
+    "caption": "MindType analyzes your choices after each game.",
+    "body": "<p>A <strong>Nash equilibrium</strong> is a situation in a game where no player can do better by changing only their own choice, given what everyone else is doing. It is named after mathematician John Nash, who proved such equilibria exist in a broad class of games.</p><h2>A simple test</h2><p>Look at a set of choices, one per player. Ask each player: \"If the others stay as they are, would you gain by switching?\" If nobody would, it is a Nash equilibrium.</p><h2>Example: the Prisoner's Dilemma</h2><p>Each player can cooperate or defect. Defecting pays more whatever the other does, so both defect. Neither can improve alone by switching to cooperate, so mutual defection is the Nash equilibrium, even though both cooperating would pay more. Read <a href=\"/guides/prisoners-dilemma-explained/\">the Prisoner's Dilemma explained</a>.</p><h2>Example: driving on one side</h2><p>If everyone drives on the right, you should too; if everyone drives on the left, you should drive on the left. Both are Nash equilibria. Games can have more than one, and which one a society lands on is a matter of convention.</p><h2>Example: coordination with different preferences</h2><p>Two friends want to meet but prefer different places. Meeting at either place is an equilibrium; going to different places is not, because each would rather switch to where the other is.</p><h2>Equilibrium is not the same as best</h2><p>The Prisoner's Dilemma shows that an equilibrium can leave everyone worse off. That is why agreements, reputation and repeated interaction matter: they change the game so better outcomes become stable.</p><h2>See what you actually do</h2><p>Real people often leave the equilibrium: they cooperate, share fairly or trust strangers. Experiments with games like the <a href=\"/guides/ultimatum-game-explained/\">Ultimatum game</a> show how strong that pull is.</p><p>Play classic game theory scenarios such as the Trust, Ultimatum and Prisoner's Dilemma games in <a href=\"/mindtype/\">MindType</a>, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.</p>",
+    "faq": [
+      [
+        "What is a Nash equilibrium in simple terms?",
+        "A set of choices where no player can do better by changing only their own choice while the others keep theirs."
+      ],
+      [
+        "Is a Nash equilibrium always the best outcome?",
+        "No. In the Prisoner's Dilemma the equilibrium, both defecting, leaves both players worse off than mutual cooperation."
+      ],
+      [
+        "Can a game have more than one Nash equilibrium?",
+        "Yes. Coordination games, such as which side of the road to drive on, have several."
+      ]
+    ]
+  },
+  {
+    "slug": "dictator-game-explained",
+    "product": "mindtype",
+    "title": "The Dictator Game Explained: Do People Share When They Don't Have To?",
+    "description": "How the Dictator game works, how it differs from the Ultimatum game, what experiments typically find about giving, and what your own choice says about generosity.",
+    "image": "assets/TypeMind/MindType_AppStore_03.png",
+    "caption": "MindType analyzes your choices after each game.",
+    "body": "<p>In the Dictator game, one player receives an amount of money and decides how much, if anything, to give to a second player. The second player has no choice at all: whatever the dictator decides is final.</p><h2>Why it was created</h2><p>In the <a href=\"/guides/ultimatum-game-explained/\">Ultimatum game</a>, proposers might offer fair splits only because they fear rejection. The Dictator game removes that fear, so what people give is closer to pure generosity or fairness.</p><h2>What experiments find</h2><p>Theory based only on self-interest predicts dictators give nothing. In laboratory studies, many people do keep everything, but a large share give something, and average gifts are often reported at around a fifth to a third of the amount. Results shift with context: anonymity, the framing of the task and whether money was earned all change how much people give.</p><h2>What your choice says</h2><ul><li>Giving nothing is not necessarily selfish in a lab setting; some people see it as a game about money.</li><li>Giving an equal split suggests a strong fairness norm.</li><li>Comparing what you give here with what you offer in the Ultimatum game separates generosity from strategy.</li></ul><h2>Related games</h2><p>The <a href=\"/guides/trust-game-explained/\">Trust game</a> adds a return step, and the <a href=\"/guides/prisoners-dilemma-explained/\">Prisoner's Dilemma</a> tests cooperation when both sides choose.</p><p>Play classic game theory scenarios such as the Trust, Ultimatum and Prisoner's Dilemma games in <a href=\"/mindtype/\">MindType</a>, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.</p>",
+    "faq": [
+      [
+        "What is the Dictator game?",
+        "A game where one player decides how to split money with another, who cannot respond. It measures giving without the threat of rejection."
+      ],
+      [
+        "How is the Dictator game different from the Ultimatum game?",
+        "In the Ultimatum game the responder can reject the offer, leaving both with nothing; in the Dictator game the responder has no say."
+      ],
+      [
+        "How much do people give in the Dictator game?",
+        "Many give nothing, but a large share give something; average gifts are often reported around a fifth to a third, depending on the setup."
+      ]
+    ]
+  },
+  {
+    "slug": "prank-video-ideas",
+    "product": "brolled",
+    "title": "12 Harmless Prank Video Ideas for TikTok and Reels",
+    "description": "Funny, harmless prank and skit video ideas for TikTok, Reels and Shorts using fake calls, notifications, text stories and meme edits, with tips to keep them clearly in fun.",
+    "image": "assets/Brolled/3.png",
+    "caption": "Brolled's home screen with its video formats.",
+    "body": "<p>The best prank videos are clearly in fun: the viewer is in on the joke, and nobody is humiliated or misled for real. These ideas work as skits you film with friends who agree to be in them.</p><h2>Fake call skits</h2><ol><li><strong>Caller name punchline:</strong> your phone rings at the worst moment and the caller name is the joke. Use the <a href=\"/brolled/fake-call-video-maker/\">fake call video maker</a>.</li><li><strong>Calls from your future self:</strong> act out a call warning you about a decision you are about to make.</li><li><strong>The pet is calling:</strong> your dog or cat \"calls\" while you are out.</li></ol><h2>Notification gags</h2><ol start=\"4\"><li><strong>Brutally honest app alerts:</strong> your fitness app notices you on the sofa. Use the <a href=\"/brolled/fake-notification-video-maker/\">fake notification video maker</a>.</li><li><strong>Group chat timing:</strong> a message lands right as someone says the opposite.</li></ol><h2>Text story skits</h2><ol start=\"6\"><li><strong>Autocorrect disaster:</strong> a chat where autocorrect ruins everything. Use the <a href=\"/brolled/fake-text-message-video-maker/\">text message story maker</a>.</li><li><strong>Plot twist ending:</strong> a normal chat with an absurd last message.</li><li><strong>Parent texting style:</strong> recreate how parents text, with permission if it is your own parent's style.</li></ol><h2>Meme edits</h2><ol start=\"9\"><li><strong>Awkward moment endings:</strong> end a fail with the <a href=\"/brolled/directed-by-robert-b-weide-meme/\">Robert B. Weide credits</a>.</li><li><strong>Time skip fails:</strong> \"5 minutes later\" with the <a href=\"/brolled/a-few-moments-later-meme/\">time card maker</a>.</li><li><strong>Sound effect timing:</strong> a vine boom on a tiny mistake, with <a href=\"/brolled/meme-sound-effects-on-video/\">meme sounds</a>.</li><li><strong>Comment reply skit:</strong> act out a viewer's comment with <a href=\"/brolled/tweet-comment-on-video/\">comment on video</a>.</li></ol><h2>Keep it harmless</h2><ul><li>Everyone on camera agrees to be filmed and posted.</li><li>Never impersonate a real person or company, or use fake alerts to scare or mislead.</li><li>No pranks involving emergencies, money or public places that could alarm strangers.</li><li>Make it obvious it is a skit, for example with a caption.</li></ul><p>All these formats are in <a href=\"/brolled/\">Brolled</a> for iPhone, free to try with 3 credits.</p>",
+    "faq": [
+      [
+        "What are good harmless prank video ideas?",
+        "Fake call skits with a funny caller name, brutally honest app notifications, autocorrect text stories and meme edits like time skips and awkward-moment credits."
+      ],
+      [
+        "How do I make a fake call video?",
+        "Use a fake call tool such as Brolled's to overlay an incoming-call screen with a custom name and photo on your clip, then film your reaction."
+      ],
+      [
+        "Are prank videos allowed on TikTok?",
+        "Platforms restrict pranks that cause distress, danger or deception. Keep them clearly in fun and with everyone's consent, and check the platform's rules."
+      ]
+    ]
   }
 ]

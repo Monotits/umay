@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>15 Useful HomeKit Automation Ideas (and How to Set Them Up) | umay.dev</title>
+  <meta name="description" content="Practical HomeKit automation ideas for arriving, leaving, mornings, nights and security, with the trigger to use for each and how to extend them with a Mac and webhooks." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://umay.dev/guides/homekit-automation-ideas/" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/css/umay.css" />
+  <link rel="stylesheet" href="/css/discovery.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="umay.dev" />
+  <meta property="og:title" content="15 Useful HomeKit Automation Ideas (and How to Set Them Up)" />
+  <meta property="og:description" content="Practical HomeKit automation ideas for arriving, leaving, mornings, nights and security, with the trigger to use for each and how to extend them with a Mac and webhooks." />
+  <meta property="og:url" content="https://umay.dev/guides/homekit-automation-ideas/" />
+  <meta property="og:image" content="https://umay.dev/assets/og/pulsehome.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@yumaydev" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "15 Useful HomeKit Automation Ideas (and How to Set Them Up)",
+  "description": "Practical HomeKit automation ideas for arriving, leaving, mornings, nights and security, with the trigger to use for each and how to extend them with a Mac and webhooks.",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://umay.dev/guides/homekit-automation-ideas/",
+  "author": {
+    "@type": "Person",
+    "name": "Buğra Günay",
+    "url": "https://umay.dev/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "umay.dev",
+    "url": "https://umay.dev/"
+  },
+  "image": "https://umay.dev/assets/Pulse/Home/home_04_rulebuilder.png"
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Apps",
+      "item": "https://umay.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://umay.dev/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "15 Useful HomeKit Automation Ideas (and How to Set Them Up)",
+      "item": "https://umay.dev/guides/homekit-automation-ideas/"
+    }
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are good HomeKit automations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lights on when you arrive after sunset, everything off when the last person leaves, a morning light fade, a Good Night scene and alerts from leak or open-door sensors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do HomeKit automations need a hub?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most do. An Apple TV or HomePod at home runs them even when your iPhone is away."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can HomeKit trigger a webhook?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly from the Home app. Shortcuts or an app like Pulse Home on a Mac can send webhooks as part of a rule."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <nav class="discovery-nav" aria-label="Main navigation"><a href="/">umay.dev</a><a href="/#products">Apps</a><a href="/guides/">Guides</a><a href="/blog/">Product stories</a><a href="/about/">About</a></nav>
+  <main class="editorial"><a href="/guides/">All guides</a>
+<h1>15 Useful HomeKit Automation Ideas (and How to Set Them Up)</h1><p class="byline">By <a href="/about/">Buğra Günay</a>, maker of Pulse Home</p>
+<p class="lead">Practical HomeKit automation ideas for arriving, leaving, mornings, nights and security, with the trigger to use for each and how to extend them with a Mac and webhooks.</p><p>Good automations remove a small daily task without surprising anyone. Here are ideas that work well, grouped by trigger. Most need a home hub.</p><h2>Arriving home</h2><ol><li>Turn on entry lights when the first person arrives after sunset.</li><li>Set the thermostat to a comfortable temperature when someone is on the way home.</li><li>Unlock is best left manual; instead, send yourself a notification when the door unlocks.</li></ol><h2>Leaving home</h2><ol start="4"><li>Turn off all lights when the last person leaves.</li><li>Lower heating or cooling when no one is home.</li><li>Get a notification if a door or window sensor is open after everyone leaves.</li></ol><h2>Morning</h2><ol start="7"><li>Fade bedroom lights up at your alarm time on weekdays.</li><li>Turn on the coffee maker's smart plug at a set time.</li><li>Open smart blinds at sunrise.</li></ol><h2>Night</h2><ol start="10"><li>A "Good Night" scene that turns off lights, locks the door and lowers the temperature.</li><li>Turn on a dim hallway light when a motion sensor triggers at night.</li><li>Turn off a TV plug at a fixed late hour.</li></ol><h2>Security and awareness</h2><ol start="13"><li>Flash a light if a leak sensor detects water.</li><li>Notify you if motion is detected while everyone is away.</li><li>Turn lights on and off in the evening while you are on holiday.</li></ol><h2>Go further with a Mac</h2><p>HomeKit's built-in triggers are limited to time, location, accessories and sensors. <a href="/pulsehome/">Pulse Home</a> runs extra rules on a Mac at home: WiFi presence or geofence triggers, conditions and delays, HomeKit actions and webhooks to Home Assistant, Node-RED or IFTTT for devices outside HomeKit. See <a href="/guides/homekit-automation-arrive-leave-mac/">arrive and leave automations with a Mac</a>.</p><figure><img src="/assets/optimized/home-04-rulebuilder-7c1fb8318525-640.webp" alt="Pulse Home&#x27;s rule builder combines triggers, conditions, delays and actions." loading="lazy" srcset="/assets/optimized/home-04-rulebuilder-7c1fb8318525-320.webp 320w, /assets/optimized/home-04-rulebuilder-7c1fb8318525-640.webp 640w, /assets/optimized/home-04-rulebuilder-7c1fb8318525-960.webp 960w" sizes="(max-width: 600px) 220px, 320px" width="640" height="400" decoding="async" /><figcaption>Pulse Home&#x27;s rule builder combines triggers, conditions, delays and actions.</figcaption></figure><h2>Frequently asked questions</h2><details open><summary>What are good HomeKit automations?</summary><p>Lights on when you arrive after sunset, everything off when the last person leaves, a morning light fade, a Good Night scene and alerts from leak or open-door sensors.</p></details><details open><summary>Do HomeKit automations need a hub?</summary><p>Most do. An Apple TV or HomePod at home runs them even when your iPhone is away.</p></details><details open><summary>Can HomeKit trigger a webhook?</summary><p>Not directly from the Home app. Shortcuts or an app like Pulse Home on a Mac can send webhooks as part of a rule.</p></details>
+<aside class="discovery-panel"><h2>Try Pulse Home</h2><p>Build smart home rules on Mac with Pulse Home. Combine presence triggers, HomeKit actions and webhooks with conditions and delays for your own routines.</p><p><a href="/pulsehome/">Explore Pulse Home, features and pricing</a></p><a class="store-link" href="https://apps.apple.com/app/pulse-home-wifi-automation/id6760119994?mt=12&amp;pt=122335453&amp;ct=web-guide-homekit-automation-ideas" data-goatcounter-click="appstore-pulsehome" data-goatcounter-title="/guides/homekit-automation-ideas/">View on App Store</a></aside></main>
+  <footer class="discovery-nav"><a href="/">All apps by umay.dev</a><a href="/about/">About the developer</a><a href="mailto:experlercom@gmail.com">Contact &amp; support</a></footer>
+<!-- analytics:start --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "78b70c3491364f68a80c8d51408c56d0"}'></script><script data-goatcounter="https://yumay.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- analytics:end -->
+</body>
+</html>

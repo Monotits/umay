@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HomeKit &quot;No Response&quot;: How to Fix Accessories That Stop Responding | umay.dev</title>
+  <meta name="description" content="Why HomeKit accessories show No Response and how to fix it: power, Wi-Fi band, Thread border router, the home hub, bridges and when to reset and re-add the accessory." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://umay.dev/guides/homekit-no-response-fix/" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/css/umay.css" />
+  <link rel="stylesheet" href="/css/discovery.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="umay.dev" />
+  <meta property="og:title" content="HomeKit &quot;No Response&quot;: How to Fix Accessories That Stop Responding" />
+  <meta property="og:description" content="Why HomeKit accessories show No Response and how to fix it: power, Wi-Fi band, Thread border router, the home hub, bridges and when to reset and re-add the accessory." />
+  <meta property="og:url" content="https://umay.dev/guides/homekit-no-response-fix/" />
+  <meta property="og:image" content="https://umay.dev/assets/og/pulsehome.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@yumaydev" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "HomeKit \"No Response\": How to Fix Accessories That Stop Responding",
+  "description": "Why HomeKit accessories show No Response and how to fix it: power, Wi-Fi band, Thread border router, the home hub, bridges and when to reset and re-add the accessory.",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://umay.dev/guides/homekit-no-response-fix/",
+  "author": {
+    "@type": "Person",
+    "name": "Buğra Günay",
+    "url": "https://umay.dev/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "umay.dev",
+    "url": "https://umay.dev/"
+  },
+  "image": "https://umay.dev/assets/Pulse/Home/home_03_rules.png"
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Apps",
+      "item": "https://umay.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://umay.dev/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "HomeKit \"No Response\": How to Fix Accessories That Stop Responding",
+      "item": "https://umay.dev/guides/homekit-no-response-fix/"
+    }
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does No Response mean in HomeKit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Home app cannot reach the accessory, usually because of power, Wi-Fi, Thread, the home hub or a bridge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do my HomeKit accessories keep going No Response?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common causes are a weak Wi-Fi signal or the wrong Wi-Fi band, no Thread border router in range, an offline hub or bridge, or outdated firmware."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to re-add an accessory that says No Response?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only as a last resort, after checking power, network, hub and firmware."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <nav class="discovery-nav" aria-label="Main navigation"><a href="/">umay.dev</a><a href="/#products">Apps</a><a href="/guides/">Guides</a><a href="/blog/">Product stories</a><a href="/about/">About</a></nav>
+  <main class="editorial"><a href="/guides/">All guides</a>
+<h1>HomeKit &quot;No Response&quot;: How to Fix Accessories That Stop Responding</h1><p class="byline">By <a href="/about/">Buğra Günay</a>, maker of Pulse Home</p>
+<p class="lead">Why HomeKit accessories show No Response and how to fix it: power, Wi-Fi band, Thread border router, the home hub, bridges and when to reset and re-add the accessory.</p><p>"No Response" in the Home app means your iPhone or home hub cannot reach the accessory. It also breaks any automation that uses it. Work through these steps in order.</p><h2>1. Check power</h2><p>Make sure the accessory is powered and, for smart bulbs, that the wall switch is on. Battery accessories may simply need new batteries.</p><h2>2. Restart the accessory and your router</h2><p>Power-cycle the accessory. If several accessories show No Response at once, restart the Wi-Fi router.</p><h2>3. Check the Wi-Fi band</h2><p>Many Wi-Fi accessories only work on 2.4 GHz. If your router combines bands or uses band steering, the accessory may struggle to connect; check its manufacturer's guidance.</p><h2>4. Check Thread accessories</h2><p>Thread accessories need a Thread border router in range, such as a HomePod mini or a recent Apple TV 4K. Add one closer to the accessory if needed.</p><h2>5. Check the home hub</h2><p>In Home Settings → Home Hubs &amp; Bridges, make sure a hub shows as Connected. Restart it if not.</p><h2>6. Check bridges</h2><p>Accessories behind a bridge (Hue, Aqara and others) depend on it. Restart the bridge and update its firmware in the manufacturer's app.</p><h2>7. Update firmware and iOS</h2><p>Update the accessory, the hub and your iPhone. Version mismatches cause many connection problems.</p><h2>8. Remove and re-add</h2><p>As a last step, remove the accessory from the Home app, reset it as the manufacturer describes and add it again. You will need to rebuild automations that used it.</p><h2>Automations that keep failing</h2><p>See <a href="/guides/homekit-automation-not-working/">HomeKit automation not working</a> for automation-specific fixes, or run rules from a Mac at home with <a href="/pulsehome/">Pulse Home</a>.</p><figure><img src="/assets/optimized/home-03-rules-d01cb551041b-640.webp" alt="Unresponsive accessories also break automations that use them." loading="lazy" srcset="/assets/optimized/home-03-rules-d01cb551041b-320.webp 320w, /assets/optimized/home-03-rules-d01cb551041b-640.webp 640w, /assets/optimized/home-03-rules-d01cb551041b-960.webp 960w" sizes="(max-width: 600px) 220px, 320px" width="640" height="400" decoding="async" /><figcaption>Unresponsive accessories also break automations that use them.</figcaption></figure><h2>Frequently asked questions</h2><details open><summary>What does No Response mean in HomeKit?</summary><p>The Home app cannot reach the accessory, usually because of power, Wi-Fi, Thread, the home hub or a bridge.</p></details><details open><summary>Why do my HomeKit accessories keep going No Response?</summary><p>Common causes are a weak Wi-Fi signal or the wrong Wi-Fi band, no Thread border router in range, an offline hub or bridge, or outdated firmware.</p></details><details open><summary>Do I need to re-add an accessory that says No Response?</summary><p>Only as a last resort, after checking power, network, hub and firmware.</p></details>
+<aside class="discovery-panel"><h2>Try Pulse Home</h2><p>Build smart home rules on Mac with Pulse Home. Combine presence triggers, HomeKit actions and webhooks with conditions and delays for your own routines.</p><p><a href="/pulsehome/">Explore Pulse Home, features and pricing</a></p><a class="store-link" href="https://apps.apple.com/app/pulse-home-wifi-automation/id6760119994?mt=12&amp;pt=122335453&amp;ct=web-guide-homekit-no-response-fix" data-goatcounter-click="appstore-pulsehome" data-goatcounter-title="/guides/homekit-no-response-fix/">View on App Store</a></aside></main>
+  <footer class="discovery-nav"><a href="/">All apps by umay.dev</a><a href="/about/">About the developer</a><a href="mailto:experlercom@gmail.com">Contact &amp; support</a></footer>
+<!-- analytics:start --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "78b70c3491364f68a80c8d51408c56d0"}'></script><script data-goatcounter="https://yumay.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- analytics:end -->
+</body>
+</html>

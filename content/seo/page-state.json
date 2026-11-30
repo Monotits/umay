@@ -1,6 +1,6 @@
 {
   "about/index.html": {
-    "sha256": "dab84b22fec8bc0cba9b83d2b3389c0ee6e4292f059922718d888b7fff9b140b",
+    "sha256": "fc18e9c8e8bc04a9df6c783d7a19b20b5c75ae03881d5ff2e41b4eeb76526daa",
     "lastmod": "2026-11-30"
   },
   "blog/building-the-ultimate-meme-maker.html": {
@@ -64,8 +64,8 @@
     "lastmod": "2026-11-12"
   },
   "brolled/index.html": {
-    "sha256": "5b80fc5dab9b9e825ceeb2f70584088ba62c4d60e42af32c8e3ad1c88dd918ac",
-    "lastmod": "2026-11-21"
+    "sha256": "86c07a24416f78f17f5bb759de113df7e38c648fd52b0a47fbeb9533dafda02e",
+    "lastmod": "2026-11-30"
   },
   "brolled/lyric-video-maker/index.html": {
     "sha256": "307673ac705ab3aecf102d91ae27c631389d474b939c432f73528b1c6c2ff01b",
@@ -135,6 +135,10 @@
     "sha256": "e91cdc40c2153c57f35e26b72f91271b233133e96541fc0b2f506e2e27be45fd",
     "lastmod": "2026-11-21"
   },
+  "guides/dictator-game-explained/index.html": {
+    "sha256": "644339c30501b77ca354b75ca6523508187b4b299de2a9de67dfc951004855e6",
+    "lastmod": "2026-11-30"
+  },
   "guides/film-look-iphone-video/index.html": {
     "sha256": "db7bd8cec980814bd862a9dbdab79f3a4bc013701fa107f69e9e0836b4215e75",
     "lastmod": "2026-11-21"
@@ -147,21 +151,41 @@
     "sha256": "6fc988a7fb4f6a085054fd538066c7da74d7b30eca4a6eb80e8e04ea45478cdc",
     "lastmod": "2026-11-12"
   },
+  "guides/homekit-automation-ideas/index.html": {
+    "sha256": "30765aafb510e9daff97e608386e2c4709761f9ddb3137caae1c5620d83fdcaa",
+    "lastmod": "2026-11-30"
+  },
   "guides/homekit-automation-not-working/index.html": {
     "sha256": "c8bf8530681166867c345a9cbd218a00255fc07120542b6716fa71d3a07209a3",
     "lastmod": "2026-11-21"
   },
+  "guides/homekit-no-response-fix/index.html": {
+    "sha256": "e9c609d006f7a7d1f0cebc96c3977f85633036895a26839d5d6ffa03478c2529",
+    "lastmod": "2026-11-30"
+  },
+  "guides/homepod-vs-apple-tv-home-hub/index.html": {
+    "sha256": "ec0fc5023c6b102d10a9190e4d47705699ef73a8503711fdc4186ba474d95056",
+    "lastmod": "2026-11-30"
+  },
   "guides/index.html": {
-    "sha256": "969672fef5a3ac21b1f44ea2ce8ab30939ca5a46ef5636f5397e0c16cbff9c0c",
+    "sha256": "258d6563c3f0832da4ee9970c3396fe4849c6fdaa29e1c4aac6d3f47dc635943",
     "lastmod": "2026-11-30"
   },
   "guides/mac-homekit-hub/index.html": {
     "sha256": "66bc8cb1f75aaf6ffbebc20481e71237fed56b5d84e8815718499f73452ecc09",
     "lastmod": "2026-11-30"
   },
+  "guides/nash-equilibrium-explained/index.html": {
+    "sha256": "27b3ee7f990600b37f6ecbd9bb4394d5e4fc29cd024f4315f2f13e8be46ef722",
+    "lastmod": "2026-11-30"
+  },
   "guides/personality-test-without-email/index.html": {
     "sha256": "350e087dbd14bdff2715cf31e94e99e1062fdba9d8e7d0c9410158bd9f7e4201",
     "lastmod": "2026-11-21"
+  },
+  "guides/prank-video-ideas/index.html": {
+    "sha256": "7c7902f2ff1666fe6e1ef9d404bc549493569e24bd266f4bece00f89d7674e71",
+    "lastmod": "2026-11-30"
   },
   "guides/prisoners-dilemma-explained/index.html": {
     "sha256": "69418ee4ae300268673cd194341193c4aab2964efc452bd7e15694784a39f9a5",
@@ -203,6 +227,10 @@
     "sha256": "825e5320681ced2291c5d9a502999f84c283b82bb4f6abf4b04edf41d54ee55a",
     "lastmod": "2026-11-21"
   },
+  "guides/tell-if-someone-used-your-mac/index.html": {
+    "sha256": "4d55039965fd097fbdb8ba7bfe3daf0c69449b886b71a14813ddffdb3463fb8d",
+    "lastmod": "2026-11-30"
+  },
   "guides/tell-if-someone-was-in-your-room/index.html": {
     "sha256": "39fcc378d60a46e624bf3be80b6fe4cb981782261a70316b28406133e0073ba9",
     "lastmod": "2026-11-21"
@@ -232,19 +260,19 @@
     "lastmod": "2026-11-12"
   },
   "index.html": {
-    "sha256": "ef1653e245c6885b2974e91de6d5ce67d9de5cab02eeb788572922a33117698d",
+    "sha256": "e8fe1e424d42caee950f8fb22c718e5a21bd7d165dbc8d25b4f1ff17e3647fc9",
     "lastmod": "2026-11-30"
   },
   "mindtype/index.html": {
-    "sha256": "b630581ad46e9d2e75ae23f6dae60988196a56924a462cdf2897650bc322df01",
-    "lastmod": "2026-11-21"
+    "sha256": "8e34161abf6ba12e3ba77c20bdbe4c20c5ff97a19b6a8d9f65713474e473397d",
+    "lastmod": "2026-11-30"
   },
   "pulseguard/index.html": {
-    "sha256": "215b8be836c18c31115ba18ee3e471fdab16238a026e1e4763e8168bc2f077a8",
-    "lastmod": "2026-11-21"
+    "sha256": "2ee6bad99c7bc1b3f41dd94f72f97606511603cf5c63a2c1c556b735abfa610f",
+    "lastmod": "2026-11-30"
   },
   "pulsehome/index.html": {
-    "sha256": "248bb25b844b5acf97be30e943ac1c71c7531d69581be92121207f1df2b300bd",
+    "sha256": "48eeac5f7c5b8938e0845751d7008257a9a600fc63837429e4bf02425065b078",
     "lastmod": "2026-11-30"
   },
   "shadowart/index.html": {
