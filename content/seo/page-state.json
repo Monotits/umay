@@ -1,7 +1,7 @@
 {
   "about/index.html": {
-    "sha256": "fc18e9c8e8bc04a9df6c783d7a19b20b5c75ae03881d5ff2e41b4eeb76526daa",
-    "lastmod": "2026-11-30"
+    "sha256": "e9a4cf3ef8b7927ebc0d6033ac0ff31eca73dac54ed31623ac4441340a1fe6cc",
+    "lastmod": "2026-12-14"
   },
   "blog/building-the-ultimate-meme-maker.html": {
     "sha256": "592fa8406ddf23a4cf2431a6ef7cb1fd870d1db93879f0fd5fab2eff1243f61f",
@@ -259,9 +259,13 @@
     "sha256": "07cbaab4e97faf65f9b28effbe78a4ee5be93725a5d2b8f23ad71b5c0d61aeef",
     "lastmod": "2026-11-12"
   },
+  "ikimizinnotu/index.html": {
+    "sha256": "e27962ced0f6a6d9e0b70b6426c61a1a7a74eb29418a2cd4bb42e42674817f26",
+    "lastmod": "2026-12-14"
+  },
   "index.html": {
-    "sha256": "e8fe1e424d42caee950f8fb22c718e5a21bd7d165dbc8d25b4f1ff17e3647fc9",
-    "lastmod": "2026-11-30"
+    "sha256": "7628b78d46663ec5cc2f87968f379f3daa124e62c9fefc69218129983da872d1",
+    "lastmod": "2026-12-14"
   },
   "mindtype/index.html": {
     "sha256": "8e34161abf6ba12e3ba77c20bdbe4c20c5ff97a19b6a8d9f65713474e473397d",

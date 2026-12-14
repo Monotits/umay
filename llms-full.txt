@@ -23,6 +23,32 @@ Q: How does ShadowART use AI?
 A: ShadowART uses Apple Core ML and the Natural Language framework for real-time sentiment analysis on your journal entries as you write. The app detects emotional tone, identifies recurring themes, maps entries to shadow archetypes, and generates personalized affirmations based on your patterns. All AI processing happens locally on your device—no data is sent to external AI services.
 
 
+## İkimizin Notu
+
+A Turkish-language app for couples to share household chores fairly: map who does what, assign jobs to each other, track them to done and keep shared reminders. iPhone and Android.
+
+- Platform: iOS
+- Page: https://umay.dev/ikimizinnotu/
+- App Store: https://apps.apple.com/app/id6846428480
+
+### Frequently asked questions
+
+Q: What is İkimizin Notu?
+A: A Turkish-language app for couples to share household responsibilities fairly. Partners map who does what across 51 household tasks, assign jobs to each other, track their status and keep shared reminders, with a daily question and a weekly dilemma for the relationship.
+
+Q: Is İkimizin Notu available in English?
+A: No. The app, its content and its website are in Turkish, made for Turkish-speaking couples in Türkiye and abroad.
+
+Q: Which platforms does it support?
+A: iPhone on the App Store and Android 7.0 or later on Google Play. A web trial of the household load map is available on ikimizinnotu.com without installing.
+
+Q: Is it free?
+A: Yes, free to start. İkimizin Notu Plus, monthly or yearly, adds follow-up reminders, recurring tasks, ready-made packs and full history. Plus is currently purchased on iPhone, and one purchase unlocks it for both partners.
+
+Q: Do we need an account or email?
+A: No. Accounts are anonymous, with no email, phone number or password. Partners pair with a link or a 6-character code. There are no ads, and analytics are used only with consent.
+
+
 ## MindType
 
 A personality test based on what you do, not what you say. Play short game theory scenarios on iPhone, then see your decision type, 10 dimensions and biases. Free, no email.

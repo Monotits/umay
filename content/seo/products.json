@@ -49,6 +49,47 @@
     ]
   },
   {
+    "slug": "ikimizinnotu",
+    "name": "İkimizin Notu",
+    "category": "LifestyleApplication",
+    "platform": "iOS",
+    "icon": "ikimizinnotu/icon.png",
+    "title": "İkimizin Notu — Household Chore Sharing App for Couples (Turkish)",
+    "summary": "A Turkish-language app for couples to share household chores fairly: map who does what, assign jobs to each other, track them to done and keep shared reminders. iPhone and Android.",
+    "heading": "Household chore sharing app for couples, in Turkish",
+    "color": "pink",
+    "screenshots": [
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-01.png",
+        "alt": "İkimizin Notu screen 1"
+      },
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-02.png",
+        "alt": "İkimizin Notu screen 2"
+      },
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-03.png",
+        "alt": "İkimizin Notu screen 3"
+      },
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-04.png",
+        "alt": "İkimizin Notu screen 4"
+      },
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-05.png",
+        "alt": "İkimizin Notu screen 5"
+      },
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-06.png",
+        "alt": "İkimizin Notu screen 6"
+      },
+      {
+        "src": "https://ikimizinnotu.com/assets/img/ekran-07.png",
+        "alt": "İkimizin Notu screen 7"
+      }
+    ]
+  },
+  {
     "slug": "mindtype",
     "name": "MindType",
     "category": "EducationalApplication",

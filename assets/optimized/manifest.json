@@ -1679,6 +1679,24 @@
       }
     ]
   },
+  "ikimizinnotu/icon.png": {
+    "originalBytes": 28886,
+    "sha256": "5fd64b5b5a1bf5ef82ef61b488238a97efb599da8558e7999b5f0bf744ac7bcc",
+    "variants": [
+      {
+        "bytes": 3280,
+        "height": 320,
+        "path": "/assets/optimized/icon-50838c8d2703-320.webp",
+        "width": 320
+      },
+      {
+        "bytes": 5270,
+        "height": 512,
+        "path": "/assets/optimized/icon-50838c8d2703-512.webp",
+        "width": 512
+      }
+    ]
+  },
   "img/brolled.png": {
     "originalBytes": 172459,
     "sha256": "2e953607ed374eb909170e2cbf6412693e737349350a19e95797ca8777946e4a",

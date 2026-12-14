@@ -61,7 +61,8 @@ def render(p):
     d.text((64, 548), 'umay.dev', font=font(FONTS, 28), fill=accent)
     d.text((64 + d.textlength('umay.dev', font=font(FONTS, 28)) + 16, 552),
            'Download on the ' + ('Mac ' if mac else '') + 'App Store', font=font(FONTS_REG, 24), fill=(160, 166, 180))
-    shot = Image.open(ROOT / p['screenshots'][0]['src']).convert('RGBA')
+    local = [x['src'] for x in p['screenshots'] if not x['src'].startswith('http')]
+    shot = Image.open(ROOT / (local[0] if local else p['icon'])).convert('RGBA')
     if mac:
         shot.thumbnail((560, 440))
         x, y0 = W - shot.width - 40, (H - shot.height) // 2

@@ -12,6 +12,12 @@ A private shadow work journal and mood tracker for iPhone. Log your mood in 10 s
 - Privacy policy: https://umay.dev/calendartprivacypolicy.html
 - Guide: [How to Keep a Private Mood Journal on iPhone](https://umay.dev/guides/private-mood-tracking-iphone/)
 
+### İkimizin Notu
+A Turkish-language app for couples to share household chores fairly: map who does what, assign jobs to each other, track them to done and keep shared reminders. iPhone and Android.
+- Platform: iOS
+- Official page: https://umay.dev/ikimizinnotu/
+- App Store: https://apps.apple.com/app/id6846428480
+
 ### MindType
 A personality test based on what you do, not what you say. Play short game theory scenarios on iPhone, then see your decision type, 10 dimensions and biases. Free, no email.
 - Platform: iOS

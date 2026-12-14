@@ -283,7 +283,8 @@ def build_home():
                       lambda m: m[1] + '/' + asset + '?v=' + version + m[2], text)
     def card(p):
         slug, name = p['slug'], E(p['name'])
-        screenshots = ''.join(f'<img src="/{shot["src"]}" alt="{E(shot["alt"], quote=True)}" loading="lazy" />' for shot in p['screenshots'])
+        # Screenshots may live on an app's own site (absolute URL) instead of in this repo.
+        screenshots = ''.join(f'<img src="{shot["src"] if shot["src"].startswith("http") else "/" + shot["src"]}" alt="{E(shot["alt"], quote=True)}" loading="lazy" />' for shot in p['screenshots'])
         wide = ' gallery-wide' if p['platform'] == 'macOS' else ''
         return f'''<article class="project-card project-featured" data-color="{p['color']}" aria-labelledby="app-{slug}">
   <div class="project-icon"><img src="/{p['icon']}" alt="{name} app icon" loading="lazy" /></div>
@@ -325,7 +326,8 @@ def mark_noindex():
 
 
 def public_pages():
-    skip = {'fonts', 'scss', 'node_modules', 'font-awesome', '.git', '.claude', 'content'}
+    # go/ holds hand-written bio-link redirects with their own counting and campaign tokens.
+    skip = {'fonts', 'scss', 'node_modules', 'font-awesome', '.git', '.claude', 'content', 'go'}
     return [p for p in ROOT.rglob('*.html') if not skip & set(p.relative_to(ROOT).parts)]
 
 
