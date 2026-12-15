@@ -17,6 +17,14 @@ PRODUCTS = json.loads((ROOT / 'content/seo/products.json').read_text())
 GUIDES = json.loads((ROOT / 'content/seo/guides.json').read_text())
 TOOLS = json.loads((ROOT / 'content/seo/tools.json').read_text())
 SITE = json.loads((ROOT / 'content/seo/site.json').read_text())
+# Retired pages: old path -> page that now covers the topic. Each gets a noindex stub that forwards.
+REDIRECTS = json.loads((ROOT / 'content/seo/redirects.json').read_text())
+HUB = '/brolled/video-formats/'
+
+
+def tool_url(t):
+    # Low-traffic format pages were merged into one hub section each (Dec 2026 cleanup).
+    return HUB + '#' + t['slug'] if t.get('merged') else f'/brolled/{t["slug"]}/'
 BLOG = json.loads((ROOT / 'blog/posts.json').read_text())
 # Superseded pages stay reachable but are kept out of the index.
 NOINDEX = ['blog/hello-world.html', 'mindtype_privacy_policy.html', 'mindtype_terms_of_use.html']
@@ -145,7 +153,7 @@ def update_product(p):
     guide_link = ('<h3>Guides</h3><ul>' + ''.join(f'<li><a href="/guides/{g["slug"]}/">{E(g["title"])}</a></li>' for g in own) + '</ul>') if own else '<p><a href="/guides/">Explore our iPhone and Mac app guides</a>.</p>'
     tools = [t for t in TOOLS if p['slug'] == 'brolled']
     if tools:
-        guide_link += '<h3>Guides for each Brolled tool</h3><ul>' + ''.join(f'<li><a href="/brolled/{t["slug"]}/">{E(t["title"])}</a></li>' for t in tools) + '</ul>'
+        guide_link += '<h3>Guides for each Brolled tool</h3><ul>' + ''.join(f'<li><a href="{tool_url(t)}">{E(t["title"])}</a></li>' for t in tools) + '</ul>'
     legal = ' · '.join(f'<a href="{p[key]}">{label}</a>' for key, label in [('privacy', 'Privacy policy'), ('terms', 'Terms of use')] if key in p)
     panel = f'''<!-- discovery:start -->
 <section class="discovery-panel" aria-label="Download and useful links">
@@ -183,20 +191,20 @@ def build_guides():
         faq_ld = schema({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}) if faq else ''
         write('guides/' + g['slug'] + '/index.html', page(g['title'], g['description'], url, body, schema(data) + schema(crumbs) + faq_ld + smart_banner(p), og_image(p['slug'])))
     cards = ''.join(f'<article><h2><a href="/guides/{g["slug"]}/">{E(g["title"])}</a></h2><p>{E(g["description"])}</p></article>' for g in GUIDES)
-    cards += '<h2>Short video formats with Brolled</h2><ul>' + ''.join(f'<li><a href="/brolled/{t["slug"]}/">{E(t["title"])}</a> — {E(t["description"])}</li>' for t in TOOLS) + '</ul>'
+    cards += '<h2>Short video formats with Brolled</h2><ul>' + ''.join(f'<li><a href="{tool_url(t)}">{E(t["title"])}</a> — {E(t["description"])}</li>' for t in TOOLS) + '</ul>'
     write('guides/index.html', page('Practical Guides for iPhone & Mac Apps', 'Practical how-tos for iPhone and Mac: color grading, captions, short video formats, filler words, supplement experiments, HomeKit automation, mood journaling and more.', '/guides/', '<h1>Make more of your apps</h1><p class="lead">Practical workflows for creating videos, keeping a journal and setting up your Mac.</p>' + cards))
 
 
 def build_tools():
     p = next(p for p in PRODUCTS if p['slug'] == 'brolled')
     by_slug = {t['slug']: t for t in TOOLS}
-    for t in TOOLS:
+    for t in [t for t in TOOLS if not t.get('merged')]:
         url = f'/brolled/{t["slug"]}/'
         steps = ''.join(f'<li><strong>{E(a)}.</strong> {E(b)}</li>' for a, b in t['steps'])
         tips = ''.join(f'<li>{E(x)}</li>' for x in t['tips'])
         faq = ''.join(f'<details open><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in t['faq'])
         image = f'<figure><img src="/{t["image"]}" alt="{E(t["imageAlt"], quote=True)}" loading="lazy" width="320" /><figcaption>{E(t["imageAlt"])}</figcaption></figure>' if t.get('image') else ''
-        related = ''.join(f'<li><a href="/brolled/{r}/">{E(by_slug[r]["title"])}</a></li>' for r in t['related'])
+        related = ''.join(f'<li><a href="{tool_url(by_slug[r])}">{E(by_slug[r]["title"])}</a></li>' for r in t['related'])
         body = f'''<a href="/brolled/">Brolled</a> › <a href="/guides/">Guides</a>
 <h1>{E(t['h1'])}</h1>{BYLINE.format('Brolled')}
 <p class="lead">{E(t['intro'])}</p>
@@ -214,6 +222,51 @@ def build_tools():
         faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in t['faq']]}
         crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Apps', 'item': BASE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Brolled', 'item': BASE + '/brolled/'}, {'@type': 'ListItem', 'position': 3, 'name': t['title'], 'item': BASE + url}]}
         write('brolled/' + t['slug'] + '/index.html', page(t['title'], t['description'], url, body, schema(howto) + schema(faq_ld) + schema(crumbs) + smart_banner(p), og_image('brolled')))
+
+
+def redirect_stub(path, target):
+    url = (target if target.startswith('http') else BASE + target).split('#')[0]
+    write(path, f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="{E(url, quote=True)}" />
+  <meta http-equiv="refresh" content="0; url={E(target, quote=True)}" />
+  <title>Moved | umay.dev</title>
+</head>
+<body><p>This page has moved: <a href="{E(target, quote=True)}">{E(url)}</a>.</p></body>
+</html>
+''')
+
+
+def build_hub():
+    p = next(p for p in PRODUCTS if p['slug'] == 'brolled')
+    merged = [t for t in TOOLS if t.get('merged')]
+    toc = ''.join(f'<li><a href="#{t["slug"]}">{E(t["tool"])}</a></li>' for t in merged)
+    sections = ''
+    for t in merged:
+        steps = ''.join(f'<li><strong>{E(a)}.</strong> {E(b)}</li>' for a, b in t['steps'])
+        tips = ''.join(f'<li>{E(x)}</li>' for x in t['tips'])
+        faq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in t['faq'])
+        sections += f'''<section id="{t["slug"]}"><h2>{E(t["h1"])}</h2><p>{E(t["intro"])}</p><h3>How to make it</h3><ol>{steps}</ol><h3>Tips</h3><ul>{tips}</ul>{faq}</section>'''
+    own = [t for t in TOOLS if not t.get('merged')]
+    more = ''.join(f'<li><a href="/brolled/{t["slug"]}/">{E(t["title"])}</a></li>' for t in own)
+    body = f'''<a href="/brolled/">Brolled</a> › <a href="/guides/">Guides</a>
+<h1>Short video formats you can make on iPhone</h1>{BYLINE.format('Brolled')}
+<p class="lead">Reddit stories, text message stories, Would You Rather, quizzes, tier lists, beat-synced edits and classic meme endings: what each short video format is, how to make it on iPhone with Brolled, and tips that make it work on TikTok, Reels and Shorts.</p>
+<a class="store-link cta" href="{E(p['store'], quote=True)}">Try them in Brolled — free on the App Store</a>
+<h2>Formats on this page</h2><ul>{toc}</ul>{sections}
+<h2>More Brolled guides</h2><ul>{more}</ul>
+<aside class="discovery-panel"><h2>Brolled: 19 short video tools in one app</h2><p>{E(p['summary'])} Free download with 3 free credits and every tool unlocked; free exports are SD with a watermark, and Pro removes the watermark and adds HD.</p><a class="store-link" href="{E(p['store'], quote=True)}">View on App Store</a></aside>'''
+    items = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Short video formats', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': t['h1'], 'url': BASE + HUB + '#' + t['slug']} for i, t in enumerate(merged)]}
+    faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for t in merged for q, a in t['faq'][:2]]}
+    crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Apps', 'item': BASE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Brolled', 'item': BASE + '/brolled/'}, {'@type': 'ListItem', 'position': 3, 'name': 'Short video formats', 'item': BASE + HUB}]}
+    write('brolled/video-formats/index.html', page('Short Video Formats for TikTok & Reels: How to Make Each on iPhone', 'Reddit stories, fake text stories, Would You Rather, quiz videos, tier lists, beat sync, meme endings and more: what each format is and how to make it on iPhone.', HUB, body, schema(items) + schema(faq_ld) + schema(crumbs) + smart_banner(p), og_image('brolled')))
+    for t in merged:
+        redirect_stub(f'brolled/{t["slug"]}/index.html', HUB + '#' + t['slug'])
+    for path, target in REDIRECTS.items():
+        redirect_stub(path + 'index.html' if path.endswith('/') else path, target)
 
 
 def build_about():
@@ -397,7 +450,7 @@ def build_llms():
             lines.append(f'- Guide: [{guide["title"]}]({BASE}/guides/{guide["slug"]}/)')
         lines.append('')
     lines += ['## Brolled video formats', '']
-    lines += [f'- [{t["title"]}]({BASE}/brolled/{t["slug"]}/): {t["description"]}' for t in TOOLS]
+    lines += [f'- [{t["title"]}]({BASE}{tool_url(t)}): {t["description"]}' for t in TOOLS]
     lines += ['', '## Guides', '']
     lines += [f'- [{g["title"]}]({BASE}/guides/{g["slug"]}/): {g["description"]}' for g in GUIDES]
     lines += ['', '## Product stories', '']
@@ -444,7 +497,7 @@ def build_llms_full():
             out += ['### FAQ'] + [f'Q: {q}\nA: {a}\n' for q, a in g['faq']]
     out += ['# Brolled video formats', '']
     for t in TOOLS:
-        out += [f'## {t["title"]}', f'URL: {BASE}/brolled/{t["slug"]}/', '', t['intro'], '', '### Steps']
+        out += [f'## {t["title"]}', f'URL: {BASE}{tool_url(t)}', '', t['intro'], '', '### Steps']
         out += [f'{i + 1}. {a}: {b}' for i, (a, b) in enumerate(t['steps'])]
         out += ['', '### Tips'] + [f'- {x}' for x in t['tips']]
         out += ['', '### FAQ'] + [f'Q: {q}\nA: {a}\n' for q, a in t['faq']]
@@ -455,8 +508,10 @@ def sitemap(today):
     paths = ['index.html', 'about/index.html', 'blog/index.html', *[p['slug'] + '/index.html' for p in PRODUCTS]]
     paths += [str(p.relative_to(ROOT)) for p in sorted((ROOT / 'guides').rglob('*.html'))]
     paths += ['blog/' + p['slug'] + '.html' for p in BLOG]
-    paths += ['brolled/' + t['slug'] + '/index.html' for t in TOOLS]
-    paths = [p for p in paths if p not in NOINDEX]
+    paths += ['brolled/' + t['slug'] + '/index.html' for t in TOOLS if not t.get('merged')]
+    paths += ['brolled/video-formats/index.html']
+    # Redirect stubs and other noindex pages never belong in the sitemap.
+    paths = [p for p in paths if p not in NOINDEX and 'name="robots" content="noindex' not in (ROOT / p).read_text()]
     state_path = ROOT / 'content/seo/page-state.json'
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -491,6 +546,7 @@ if __name__ == '__main__':
             update_product(product)
         build_guides()
         build_tools()
+        build_hub()
         build_about()
         build_blog()
         build_home()

@@ -57,7 +57,8 @@
       "fake-text-message-video-maker",
       "ai-quiz-video-maker",
       "would-you-rather-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "fake-text-message-video-maker",
@@ -115,7 +116,8 @@
       "reddit-story-video-maker",
       "fake-call-video-maker",
       "would-you-rather-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "would-you-rather-video-maker",
@@ -171,7 +173,8 @@
       "ai-quiz-video-maker",
       "top-5-ranking-video-maker",
       "tier-list-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "remove-video-background-iphone",
@@ -289,7 +292,8 @@
       "would-you-rather-video-maker",
       "top-5-ranking-video-maker",
       "reddit-story-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "tier-list-maker",
@@ -351,7 +355,8 @@
       "top-5-ranking-video-maker",
       "would-you-rather-video-maker",
       "beat-sync-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "beat-sync-video-maker",
@@ -407,7 +412,8 @@
       "lyric-video-maker",
       "tier-list-maker",
       "meme-sound-effects-on-video"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "directed-by-robert-b-weide-meme",
@@ -465,7 +471,8 @@
       "a-few-moments-later-meme",
       "meme-sound-effects-on-video",
       "fake-call-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "a-few-moments-later-meme",
@@ -515,7 +522,8 @@
       "directed-by-robert-b-weide-meme",
       "meme-sound-effects-on-video",
       "split-screen-reaction-video"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "meme-sound-effects-on-video",
@@ -565,7 +573,8 @@
       "directed-by-robert-b-weide-meme",
       "a-few-moments-later-meme",
       "beat-sync-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "split-screen-reaction-video",
@@ -619,7 +628,8 @@
       "a-few-moments-later-meme",
       "top-5-ranking-video-maker",
       "remove-video-background-iphone"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "lyric-video-maker",
@@ -673,7 +683,8 @@
       "beat-sync-video-maker",
       "meme-sound-effects-on-video",
       "top-5-ranking-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "top-5-ranking-video-maker",
@@ -723,7 +734,8 @@
       "tier-list-maker",
       "would-you-rather-video-maker",
       "ai-quiz-video-maker"
-    ]
+    ],
+    "merged": true
   },
   {
     "slug": "fake-call-video-maker",

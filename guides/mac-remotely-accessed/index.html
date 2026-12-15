@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Tell If Your Mac Has Been Remotely Accessed | umay.dev</title>
+  <meta name="description" content="Check Screen Sharing, Remote Login and Remote Management settings, look for remote-access apps and active connections, review login history and lock down your Mac." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://umay.dev/guides/mac-remotely-accessed/" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/css/umay.css" />
+  <link rel="stylesheet" href="/css/discovery.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="umay.dev" />
+  <meta property="og:title" content="How to Tell If Your Mac Has Been Remotely Accessed" />
+  <meta property="og:description" content="Check Screen Sharing, Remote Login and Remote Management settings, look for remote-access apps and active connections, review login history and lock down your Mac." />
+  <meta property="og:url" content="https://umay.dev/guides/mac-remotely-accessed/" />
+  <meta property="og:image" content="https://umay.dev/assets/og/pulseguard.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@yumaydev" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Tell If Your Mac Has Been Remotely Accessed",
+  "description": "Check Screen Sharing, Remote Login and Remote Management settings, look for remote-access apps and active connections, review login history and lock down your Mac.",
+  "inLanguage": "en",
+  "mainEntityOfPage": "https://umay.dev/guides/mac-remotely-accessed/",
+  "author": {
+    "@type": "Person",
+    "name": "Buğra Günay",
+    "url": "https://umay.dev/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "umay.dev",
+    "url": "https://umay.dev/"
+  },
+  "image": "https://umay.dev/assets/Pulse/Guard/guard_07_permissions.png"
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Apps",
+      "item": "https://umay.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://umay.dev/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Tell If Your Mac Has Been Remotely Accessed",
+      "item": "https://umay.dev/guides/mac-remotely-accessed/"
+    }
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I know if someone is remotely accessing my Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check System Settings → General → Sharing for enabled remote services, look for unknown remote-access apps and permissions, and review active connections and login history in Terminal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I turn off remote access on my Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In System Settings → General → Sharing, turn off Screen Sharing, Remote Management and Remote Login, and remove remote desktop apps you do not use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can someone access my Mac without me knowing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if remote access is enabled or a remote tool is installed and permitted. Reviewing sharing settings and Privacy & Security permissions shows what is allowed."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <nav class="discovery-nav" aria-label="Main navigation"><a href="/">umay.dev</a><a href="/#products">Apps</a><a href="/guides/">Guides</a><a href="/blog/">Product stories</a><a href="/about/">About</a></nav>
+  <main class="editorial"><a href="/guides/">All guides</a>
+<h1>How to Tell If Your Mac Has Been Remotely Accessed</h1><p class="byline">By <a href="/about/">Buğra Günay</a>, maker of Pulse Guard</p>
+<p class="lead">Check Screen Sharing, Remote Login and Remote Management settings, look for remote-access apps and active connections, review login history and lock down your Mac.</p><p>If you suspect someone has accessed your Mac remotely, start with the built-in sharing features, then look for remote-access apps and recent connections.</p><h2>1. Check sharing settings</h2><p>Open System Settings → General → Sharing. Screen Sharing, Remote Management, Remote Login and File Sharing should be off unless you turned them on yourself.</p><h2>2. Look for remote-access apps</h2><p>Check Applications and System Settings → General → Login Items &amp; Extensions for remote desktop tools you did not install, such as TeamViewer, AnyDesk or similar. Also review System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording and Accessibility: remote tools need these permissions.</p><h2>3. Check active network connections</h2><p>In Terminal, <code>lsof -i -P | grep ESTABLISHED</code> lists open connections and the apps that own them. Unknown apps with active connections deserve a closer look.</p><h2>4. Review login history</h2><p>In Terminal, <code>last</code> shows recent logins, including remote SSH sessions, which appear with a remote address. See also <a href="/guides/tell-if-someone-used-your-mac/">how to tell if someone used your Mac</a> in person.</p><h2>5. Lock it down</h2><ul><li>Turn off sharing services you do not use.</li><li>Remove unknown apps and revoke their permissions.</li><li>Change your Mac and Apple Account passwords and turn on two-factor authentication.</li><li>Keep macOS updated and FileVault on.</li></ul><p>If you think sensitive accounts were exposed, change those passwords from a different, trusted device, and consider professional help.</p><h2>Physical access is a risk too</h2><p><a href="/pulseguard/">Pulse Guard</a> alerts you when someone comes near your Mac while you are away, using WiFi signal changes and nearby Bluetooth devices, with no camera.</p><figure><img src="/assets/optimized/guard-07-permissions-06205d298309-640.webp" alt="Pulse Guard watches the room around your Mac without a camera." loading="lazy" srcset="/assets/optimized/guard-07-permissions-06205d298309-320.webp 320w, /assets/optimized/guard-07-permissions-06205d298309-640.webp 640w, /assets/optimized/guard-07-permissions-06205d298309-960.webp 960w" sizes="(max-width: 600px) 220px, 320px" width="640" height="400" decoding="async" /><figcaption>Pulse Guard watches the room around your Mac without a camera.</figcaption></figure><h2>Frequently asked questions</h2><details open><summary>How do I know if someone is remotely accessing my Mac?</summary><p>Check System Settings → General → Sharing for enabled remote services, look for unknown remote-access apps and permissions, and review active connections and login history in Terminal.</p></details><details open><summary>How do I turn off remote access on my Mac?</summary><p>In System Settings → General → Sharing, turn off Screen Sharing, Remote Management and Remote Login, and remove remote desktop apps you do not use.</p></details><details open><summary>Can someone access my Mac without me knowing?</summary><p>Only if remote access is enabled or a remote tool is installed and permitted. Reviewing sharing settings and Privacy &amp; Security permissions shows what is allowed.</p></details>
+<aside class="discovery-panel"><h2>Try Pulse Guard</h2><p>Monitor WiFi signal changes and nearby Bluetooth devices on your Mac with Pulse Guard. Calibrate your room and adjust alerts without adding a camera.</p><p><a href="/pulseguard/">Explore Pulse Guard, features and pricing</a></p><a class="store-link" href="https://apps.apple.com/app/pulse-guard-home-security/id6760119180?mt=12&amp;pt=122335453&amp;ct=web-guide-mac-remotely-accessed" data-goatcounter-click="appstore-pulseguard" data-goatcounter-title="/guides/mac-remotely-accessed/">View on App Store</a></aside></main>
+  <footer class="discovery-nav"><a href="/">All apps by umay.dev</a><a href="/about/">About the developer</a><a href="mailto:experlercom@gmail.com">Contact &amp; support</a></footer>
+<!-- analytics:start --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "78b70c3491364f68a80c8d51408c56d0"}'></script><script data-goatcounter="https://yumay.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- analytics:end -->
+</body>
+</html>

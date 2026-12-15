@@ -27,25 +27,6 @@
     ]
   },
   {
-    "slug": "private-mood-tracking-iphone",
-    "product": "shadowart",
-    "title": "How to Keep a Private Mood Journal on iPhone",
-    "description": "Start a simple mood journal with ShadowART: make a quick check-in, add context, revisit your archive and review privacy and sync settings.",
-    "image": "assets/ShadowART/1.png",
-    "caption": "A short mood check-in is a starting point; a longer journal entry is optional.",
-    "body": "<p>You do not need a long daily entry to keep a mood journal. A short check-in and one sentence of context can make a record easier to revisit later. ShadowART combines mood check-ins, journaling and reflection features on iPhone.</p><h2>1. Review privacy settings before your first entry</h2><p>Decide where you want your entries to be available and whether you want to use optional features. ShadowART's text analysis runs on-device. Its privacy policy also describes optional iCloud sync, opt-in analytics and biometric protection. Review these settings rather than assuming that local analysis means every optional feature is offline.</p><p>If you share your phone, consider the device's own lock settings as well. Keep the privacy policy accessible so you can revisit what each option does.</p><h2>2. Make a quick mood check-in</h2><p>Choose the feeling that best describes your experience at that moment. You can stop there. The aim is to create a record you can understand later, not to find a perfect label or maintain a perfect streak.</p><h2>3. Add one sentence of context</h2><p>If you want more detail, write what was happening around the check-in. For example: “Finished a busy morning and finally took a quiet break.” A specific note often gives you more to revisit than a label alone.</p><p>You can write a longer journal entry when you have more to say. ShadowART also includes reflection prompts and deeper journaling features, so short and long entries can coexist.</p><h2>4. Revisit your archive</h2><p>Use the calendar archive to look back over earlier entries. Compare your own notes and circumstances, rather than treating a single label or automated interpretation as a complete explanation. You might notice similar situations in several entries, or find that days you remembered as identical were actually different.</p><h2>5. Choose how much depth you want</h2><p>ShadowART includes content inspired by Jungian archetypes and guided reflection. You can explore those features if they interest you, or keep using the app for brief check-ins. The product page explains the free and Pro feature groups.</p><h2>What does private mean here?</h2><p>On-device text analysis means the analysis is performed on your phone. Sync and optional analytics are separate choices explained in the privacy policy. Check their settings and the policy before deciding what information you want to record.</p><h2>What should I expect from the results?</h2><p>A journal is a record for personal reflection. Automated text analysis and reflection prompts can give you another way to look at an entry, but they are not a professional psychological assessment. You remain the person who knows the context behind your words.</p>",
-    "faq": [
-      [
-        "Is there a private mood tracker for iPhone?",
-        "Yes. Look for an app that processes entries on your device and explains its sync options. ShadowART analyzes journal text on the iPhone; check its privacy policy and settings for how backups and sync work."
-      ],
-      [
-        "Is a mood tracker the same as a journal?",
-        "Not quite. A mood tracker records how you feel in seconds; a journal captures what happened and why. Combining a quick check-in with an optional note gives you both."
-      ]
-    ]
-  },
-  {
     "slug": "add-captions-iphone-videos",
     "product": "brolled",
     "title": "How to Add Captions to Short Videos on iPhone",
@@ -304,7 +285,7 @@
   {
     "slug": "homekit-automation-not-working",
     "product": "pulsehome",
-    "title": "HomeKit Automation Not Working? 9 Fixes to Try",
+    "title": "HomeKit Automations Not Working? 9 Fixes That Work",
     "description": "Why HomeKit automations stop running and how to fix them: home hub status, location access, accessory responses, time and condition settings, and running rules from a Mac instead.",
     "image": "assets/Pulse/Home/home_03_rules.png",
     "caption": "Pulse Home lists each rule with its trigger and status.",
@@ -373,7 +354,7 @@
   {
     "slug": "see-bluetooth-devices-nearby-mac",
     "product": "pulseguard",
-    "title": "How to See Bluetooth Devices Nearby on a Mac",
+    "title": "How to See Nearby Bluetooth Devices on a Mac (3 Ways)",
     "description": "Find nearby and connected Bluetooth devices on macOS using System Settings and System Information, and keep a list of known versus unknown devices around your Mac with Pulse Guard.",
     "image": "assets/Pulse/Guard/guard_03_devices.png",
     "caption": "Pulse Guard lists nearby Bluetooth devices and marks known and unknown ones.",
@@ -692,7 +673,7 @@
   {
     "slug": "homepod-vs-apple-tv-home-hub",
     "product": "pulsehome",
-    "title": "HomePod vs Apple TV as a HomeKit Home Hub: Which Is Better?",
+    "title": "Apple TV 4K or HomePod: Which Should Be Your Home Hub?",
     "description": "Compare HomePod, HomePod mini and Apple TV as HomeKit home hubs: Thread support, connection type, placement and reliability, plus what to do with more than one hub.",
     "image": "assets/Pulse/Home/home_02_settings.png",
     "caption": "Pulse Home can run extra automations from a Mac at home.",
@@ -784,7 +765,7 @@
   {
     "slug": "nash-equilibrium-explained",
     "product": "mindtype",
-    "title": "Nash Equilibrium Explained Simply, With Examples",
+    "title": "Nash Equilibrium: Simple Definition and Examples",
     "description": "What a Nash equilibrium is in plain language, how to find one in a payoff table, examples from the Prisoner's Dilemma and everyday life, and why equilibrium is not always the best outcome.",
     "image": "assets/TypeMind/MindType_AppStore_03.png",
     "caption": "MindType analyzes your choices after each game.",
@@ -807,8 +788,8 @@
   {
     "slug": "dictator-game-explained",
     "product": "mindtype",
-    "title": "The Dictator Game Explained: Do People Share When They Don't Have To?",
-    "description": "How the Dictator game works, how it differs from the Ultimatum game, what experiments typically find about giving, and what your own choice says about generosity.",
+    "title": "Dictator Game (Economics): Definition, Results and Examples",
+    "description": "The Dictator game in behavioral economics: one player splits money and the other cannot refuse. What experiments find, how it differs from the Ultimatum game, and how to try it.",
     "image": "assets/TypeMind/MindType_AppStore_03.png",
     "caption": "MindType analyzes your choices after each game.",
     "body": "<p>In the Dictator game, one player receives an amount of money and decides how much, if anything, to give to a second player. The second player has no choice at all: whatever the dictator decides is final.</p><h2>Why it was created</h2><p>In the <a href=\"/guides/ultimatum-game-explained/\">Ultimatum game</a>, proposers might offer fair splits only because they fear rejection. The Dictator game removes that fear, so what people give is closer to pure generosity or fairness.</p><h2>What experiments find</h2><p>Theory based only on self-interest predicts dictators give nothing. In laboratory studies, many people do keep everything, but a large share give something, and average gifts are often reported at around a fifth to a third of the amount. Results shift with context: anonymity, the framing of the task and whether money was earned all change how much people give.</p><h2>What your choice says</h2><ul><li>Giving nothing is not necessarily selfish in a lab setting; some people see it as a game about money.</li><li>Giving an equal split suggests a strong fairness norm.</li><li>Comparing what you give here with what you offer in the Ultimatum game separates generosity from strategy.</li></ul><h2>Related games</h2><p>The <a href=\"/guides/trust-game-explained/\">Trust game</a> adds a return step, and the <a href=\"/guides/prisoners-dilemma-explained/\">Prisoner's Dilemma</a> tests cooperation when both sides choose.</p><p>Play classic game theory scenarios such as the Trust, Ultimatum and Prisoner's Dilemma games in <a href=\"/mindtype/\">MindType</a>, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.</p>",
@@ -834,7 +815,7 @@
     "description": "Funny, harmless prank and skit video ideas for TikTok, Reels and Shorts using fake calls, notifications, text stories and meme edits, with tips to keep them clearly in fun.",
     "image": "assets/Brolled/3.png",
     "caption": "Brolled's home screen with its video formats.",
-    "body": "<p>The best prank videos are clearly in fun: the viewer is in on the joke, and nobody is humiliated or misled for real. These ideas work as skits you film with friends who agree to be in them.</p><h2>Fake call skits</h2><ol><li><strong>Caller name punchline:</strong> your phone rings at the worst moment and the caller name is the joke. Use the <a href=\"/brolled/fake-call-video-maker/\">fake call video maker</a>.</li><li><strong>Calls from your future self:</strong> act out a call warning you about a decision you are about to make.</li><li><strong>The pet is calling:</strong> your dog or cat \"calls\" while you are out.</li></ol><h2>Notification gags</h2><ol start=\"4\"><li><strong>Brutally honest app alerts:</strong> your fitness app notices you on the sofa. Use the <a href=\"/brolled/fake-notification-video-maker/\">fake notification video maker</a>.</li><li><strong>Group chat timing:</strong> a message lands right as someone says the opposite.</li></ol><h2>Text story skits</h2><ol start=\"6\"><li><strong>Autocorrect disaster:</strong> a chat where autocorrect ruins everything. Use the <a href=\"/brolled/fake-text-message-video-maker/\">text message story maker</a>.</li><li><strong>Plot twist ending:</strong> a normal chat with an absurd last message.</li><li><strong>Parent texting style:</strong> recreate how parents text, with permission if it is your own parent's style.</li></ol><h2>Meme edits</h2><ol start=\"9\"><li><strong>Awkward moment endings:</strong> end a fail with the <a href=\"/brolled/directed-by-robert-b-weide-meme/\">Robert B. Weide credits</a>.</li><li><strong>Time skip fails:</strong> \"5 minutes later\" with the <a href=\"/brolled/a-few-moments-later-meme/\">time card maker</a>.</li><li><strong>Sound effect timing:</strong> a vine boom on a tiny mistake, with <a href=\"/brolled/meme-sound-effects-on-video/\">meme sounds</a>.</li><li><strong>Comment reply skit:</strong> act out a viewer's comment with <a href=\"/brolled/tweet-comment-on-video/\">comment on video</a>.</li></ol><h2>Keep it harmless</h2><ul><li>Everyone on camera agrees to be filmed and posted.</li><li>Never impersonate a real person or company, or use fake alerts to scare or mislead.</li><li>No pranks involving emergencies, money or public places that could alarm strangers.</li><li>Make it obvious it is a skit, for example with a caption.</li></ul><p>All these formats are in <a href=\"/brolled/\">Brolled</a> for iPhone, free to try with 3 credits.</p>",
+    "body": "<p>The best prank videos are clearly in fun: the viewer is in on the joke, and nobody is humiliated or misled for real. These ideas work as skits you film with friends who agree to be in them.</p><h2>Fake call skits</h2><ol><li><strong>Caller name punchline:</strong> your phone rings at the worst moment and the caller name is the joke. Use the <a href=\"/brolled/fake-call-video-maker/\">fake call video maker</a>.</li><li><strong>Calls from your future self:</strong> act out a call warning you about a decision you are about to make.</li><li><strong>The pet is calling:</strong> your dog or cat \"calls\" while you are out.</li></ol><h2>Notification gags</h2><ol start=\"4\"><li><strong>Brutally honest app alerts:</strong> your fitness app notices you on the sofa. Use the <a href=\"/brolled/fake-notification-video-maker/\">fake notification video maker</a>.</li><li><strong>Group chat timing:</strong> a message lands right as someone says the opposite.</li></ol><h2>Text story skits</h2><ol start=\"6\"><li><strong>Autocorrect disaster:</strong> a chat where autocorrect ruins everything. Use the <a href=\"/brolled/video-formats/#fake-text-message-video-maker\">text message story maker</a>.</li><li><strong>Plot twist ending:</strong> a normal chat with an absurd last message.</li><li><strong>Parent texting style:</strong> recreate how parents text, with permission if it is your own parent's style.</li></ol><h2>Meme edits</h2><ol start=\"9\"><li><strong>Awkward moment endings:</strong> end a fail with the <a href=\"/brolled/video-formats/#directed-by-robert-b-weide-meme\">Robert B. Weide credits</a>.</li><li><strong>Time skip fails:</strong> \"5 minutes later\" with the <a href=\"/brolled/video-formats/#a-few-moments-later-meme\">time card maker</a>.</li><li><strong>Sound effect timing:</strong> a vine boom on a tiny mistake, with <a href=\"/brolled/video-formats/#meme-sound-effects-on-video\">meme sounds</a>.</li><li><strong>Comment reply skit:</strong> act out a viewer's comment with <a href=\"/brolled/tweet-comment-on-video/\">comment on video</a>.</li></ol><h2>Keep it harmless</h2><ul><li>Everyone on camera agrees to be filmed and posted.</li><li>Never impersonate a real person or company, or use fake alerts to scare or mislead.</li><li>No pranks involving emergencies, money or public places that could alarm strangers.</li><li>Make it obvious it is a skit, for example with a caption.</li></ul><p>All these formats are in <a href=\"/brolled/\">Brolled</a> for iPhone, free to try with 3 credits.</p>",
     "faq": [
       [
         "What are good harmless prank video ideas?",
@@ -847,6 +828,98 @@
       [
         "Are prank videos allowed on TikTok?",
         "Platforms restrict pranks that cause distress, danger or deception. Keep them clearly in fun and with everyone's consent, and check the platform's rules."
+      ]
+    ]
+  },
+  {
+    "slug": "home-hub-not-responding",
+    "product": "pulsehome",
+    "title": "Home Hub Not Responding: Fix Apple TV and HomePod Hubs",
+    "description": "Why the Home app says your home hub is not responding and how to fix it on Apple TV and HomePod: network, sign-in, updates, restarts and choosing which hub is active.",
+    "image": "assets/Pulse/Home/home_02_settings.png",
+    "caption": "Pulse Home can run extra automations from a Mac at home.",
+    "body": "<p>When the Home app shows your home hub as Not Responding, remote control and most automations stop working. The hub is an Apple TV or HomePod that has to stay online, signed in and up to date.</p><h2>1. See which hub has the problem</h2><p>Open the Home app → Home Settings → Home Hubs &amp; Bridges. One hub is Connected (active), others are Standby. Note which one says Not Responding.</p><h2>2. Check power and network</h2><p>Make sure the device is on and connected. An Apple TV on Ethernet is the most stable. For HomePod, check it appears in the Home app and plays audio.</p><h2>3. Restart the hub</h2><p>Apple TV: Settings → System → Restart. HomePod: in the Home app, press and hold the HomePod, open its settings and choose Reset HomePod → Restart HomePod.</p><h2>4. Check the Apple Account</h2><p>The hub must be signed in to the same Apple Account as the home owner. On Apple TV, check Settings → Users and Accounts; HomePod uses the account of the iPhone that set it up.</p><h2>5. Update software</h2><p>Update tvOS, HomePod software and your iPhone. Mismatched versions are a common reason a hub drops out.</p><h2>6. Keep Apple TV awake for HomeKit</h2><p>Apple TV sleeps but keeps acting as a hub. If it often disappears, check it is not unplugged by a smart plug or power strip, and that its Wi-Fi signal is strong.</p><h2>7. Remove extra hubs if needed</h2><p>Several hubs should hand over automatically, but an old or rarely used device can cause trouble. Unplug a hub you no longer need and see whether the problem stops.</p><h2>Still unreliable?</h2><p>A Mac that stays at home can run automations independently of the hub with <a href=\"/pulsehome/\">Pulse Home</a>. See also <a href=\"/guides/homepod-vs-apple-tv-home-hub/\">Apple TV or HomePod as a home hub</a> and <a href=\"/guides/homekit-no-response-fix/\">fixing accessories that show No Response</a>.</p>",
+    "faq": [
+      [
+        "Why does my home hub say Not Responding?",
+        "The Apple TV or HomePod acting as hub is offline, signed in to a different Apple Account, out of date, or has lost its network connection."
+      ],
+      [
+        "How do I restart my HomePod home hub?",
+        "In the Home app, press and hold the HomePod, open its settings, choose Reset HomePod and then Restart HomePod."
+      ],
+      [
+        "Can I choose which home hub is active?",
+        "Home picks the active hub automatically. You can influence it by removing or unplugging hubs you do not want to use."
+      ]
+    ]
+  },
+  {
+    "slug": "stag-hunt-game-explained",
+    "product": "mindtype",
+    "title": "Stag Hunt Game Explained: Cooperation, Risk and Trust",
+    "description": "The Stag Hunt game in game theory: two Nash equilibria, why players often choose the safe option, how it differs from the Prisoner's Dilemma, and real-life examples.",
+    "image": "assets/TypeMind/MindType_AppStore_03.png",
+    "caption": "MindType analyzes your choices after each game.",
+    "body": "<p>The Stag Hunt is a coordination game based on a story by Jean-Jacques Rousseau. Two hunters can work together to catch a stag, a large reward that needs both of them, or each hunt a hare alone, a smaller but guaranteed reward.</p><h2>The payoffs</h2><ul><li>Both hunt stag: big reward for both, for example 4 each.</li><li>Both hunt hare: small but safe, 2 each.</li><li>One hunts stag, the other hare: the stag hunter gets nothing (0), the hare hunter still gets 2.</li></ul><h2>Two Nash equilibria</h2><p>Both hunting stag is an equilibrium, and so is both hunting hare: in each case neither player gains by switching alone. Stag-stag pays more, but hare-hare is safer, because hunting stag is only worth it if you trust the other player to do the same. Read <a href=\"/guides/nash-equilibrium-explained/\">Nash equilibrium explained</a>.</p><h2>Stag Hunt vs. Prisoner's Dilemma</h2><p>In the <a href=\"/guides/prisoners-dilemma-explained/\">Prisoner's Dilemma</a>, betraying always pays more for the individual. In the Stag Hunt, cooperating is best if the other cooperates; the problem is trust, not temptation. That makes it a model of coordination and confidence rather than greed.</p><h2>Real-life examples</h2><ul><li>Team projects where the big result needs everyone's effort.</li><li>Adopting a new standard or tool only if colleagues do too.</li><li>Countries joining an agreement that only works if others join.</li></ul><h2>What your choice says</h2><p>Choosing stag shows trust and appetite for shared gains; choosing hare shows caution. Neither is wrong: the right choice depends on how well you know the other player.</p><p>Play classic game theory scenarios in <a href=\"/mindtype/\">MindType</a>, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.</p>",
+    "faq": [
+      [
+        "What is the Stag Hunt game?",
+        "A coordination game where two players can cooperate for a large reward or each take a smaller, safe reward alone."
+      ],
+      [
+        "What is the difference between the Stag Hunt and the Prisoner's Dilemma?",
+        "In the Prisoner's Dilemma defecting always pays more individually. In the Stag Hunt cooperating is best if the other cooperates, so the issue is trust rather than temptation."
+      ],
+      [
+        "How many Nash equilibria does the Stag Hunt have?",
+        "Two pure-strategy equilibria: both hunt stag, or both hunt hare."
+      ]
+    ]
+  },
+  {
+    "slug": "public-goods-game-explained",
+    "product": "mindtype",
+    "title": "Public Goods Game Explained: Free Riders and Cooperation",
+    "description": "How the Public Goods game works, why free riding is tempting, what experiments find about contributions over time and what punishment changes, with everyday examples.",
+    "image": "assets/TypeMind/MindType_AppStore_03.png",
+    "caption": "MindType analyzes your choices after each game.",
+    "body": "<p>In the Public Goods game, each player in a group receives some money and decides how much to put into a shared pot. The pot is multiplied and split equally among everyone, whether they contributed or not.</p><h2>An example</h2><p>Four players each get 10. Everything in the pot is doubled and shared equally. If everyone puts in 10, the pot is 80 and each gets 20. If you keep your 10 while the others put in theirs, the pot is 60, you get 15 from it plus your 10, so 25. Keeping your money pays more for you, but if everyone does that, each ends with only 10.</p><h2>The free rider problem</h2><p>Because each player gains by contributing less while still sharing the pot, theory based only on self-interest predicts nobody contributes. That is the free rider problem behind many shared resources.</p><h2>What experiments find</h2><p>People usually start by contributing a substantial share, often around half, but contributions tend to fall over repeated rounds as players see others free ride. When players can punish free riders, even at a cost to themselves, contributions often stay higher.</p><h2>Everyday examples</h2><ul><li>Shared kitchens and office supplies.</li><li>Group assignments where one person does little.</li><li>Open-source software, public radio and community projects.</li><li>Household chores shared between partners or flatmates.</li></ul><h2>Related games</h2><p>The <a href=\"/guides/prisoners-dilemma-explained/\">Prisoner's Dilemma</a> is the two-player version of the same tension, and the <a href=\"/guides/trust-game-explained/\">Trust game</a> looks at trust and reciprocity.</p><p>Play classic game theory scenarios in <a href=\"/mindtype/\">MindType</a>, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.</p>",
+    "faq": [
+      [
+        "What is the Public Goods game?",
+        "A group game where each player decides how much to put into a shared pot that is multiplied and split equally, so everyone benefits from contributions but each gains by keeping their own money."
+      ],
+      [
+        "What is a free rider?",
+        "Someone who benefits from a shared resource without contributing their fair share."
+      ],
+      [
+        "Why do contributions fall over time in the Public Goods game?",
+        "Players who see others contribute little reduce their own contributions, so cooperation tends to decline unless there is a way to punish or reward."
+      ]
+    ]
+  },
+  {
+    "slug": "mac-remotely-accessed",
+    "product": "pulseguard",
+    "title": "How to Tell If Your Mac Has Been Remotely Accessed",
+    "description": "Check Screen Sharing, Remote Login and Remote Management settings, look for remote-access apps and active connections, review login history and lock down your Mac.",
+    "image": "assets/Pulse/Guard/guard_07_permissions.png",
+    "caption": "Pulse Guard watches the room around your Mac without a camera.",
+    "body": "<p>If you suspect someone has accessed your Mac remotely, start with the built-in sharing features, then look for remote-access apps and recent connections.</p><h2>1. Check sharing settings</h2><p>Open System Settings → General → Sharing. Screen Sharing, Remote Management, Remote Login and File Sharing should be off unless you turned them on yourself.</p><h2>2. Look for remote-access apps</h2><p>Check Applications and System Settings → General → Login Items &amp; Extensions for remote desktop tools you did not install, such as TeamViewer, AnyDesk or similar. Also review System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording and Accessibility: remote tools need these permissions.</p><h2>3. Check active network connections</h2><p>In Terminal, <code>lsof -i -P | grep ESTABLISHED</code> lists open connections and the apps that own them. Unknown apps with active connections deserve a closer look.</p><h2>4. Review login history</h2><p>In Terminal, <code>last</code> shows recent logins, including remote SSH sessions, which appear with a remote address. See also <a href=\"/guides/tell-if-someone-used-your-mac/\">how to tell if someone used your Mac</a> in person.</p><h2>5. Lock it down</h2><ul><li>Turn off sharing services you do not use.</li><li>Remove unknown apps and revoke their permissions.</li><li>Change your Mac and Apple Account passwords and turn on two-factor authentication.</li><li>Keep macOS updated and FileVault on.</li></ul><p>If you think sensitive accounts were exposed, change those passwords from a different, trusted device, and consider professional help.</p><h2>Physical access is a risk too</h2><p><a href=\"/pulseguard/\">Pulse Guard</a> alerts you when someone comes near your Mac while you are away, using WiFi signal changes and nearby Bluetooth devices, with no camera.</p>",
+    "faq": [
+      [
+        "How do I know if someone is remotely accessing my Mac?",
+        "Check System Settings → General → Sharing for enabled remote services, look for unknown remote-access apps and permissions, and review active connections and login history in Terminal."
+      ],
+      [
+        "How do I turn off remote access on my Mac?",
+        "In System Settings → General → Sharing, turn off Screen Sharing, Remote Management and Remote Login, and remove remote desktop apps you do not use."
+      ],
+      [
+        "Can someone access my Mac without me knowing?",
+        "Only if remote access is enabled or a remote tool is installed and permitted. Reviewing sharing settings and Privacy & Security permissions shows what is allowed."
       ]
     ]
   }

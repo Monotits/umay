@@ -270,43 +270,6 @@ A: iMovie does not import custom LUT files. It offers its own filters. For LUT-b
 Q: Can you color grade iPhone video on the phone?
 A: Yes. For most social video, applying a look and adjusting exposure, contrast, saturation and temperature on the phone is enough. Desktop tools such as DaVinci Resolve give more control for longer projects.
 
-## How to Keep a Private Mood Journal on iPhone
-URL: https://umay.dev/guides/private-mood-tracking-iphone/
-
-Start a simple mood journal with ShadowART: make a quick check-in, add context, revisit your archive and review privacy and sync settings.
-
-You do not need a long daily entry to keep a mood journal. A short check-in and one sentence of context can make a record easier to revisit later. ShadowART combines mood check-ins, journaling and reflection features on iPhone.
-
-### 1. Review privacy settings before your first entry
-Decide where you want your entries to be available and whether you want to use optional features. ShadowART's text analysis runs on-device. Its privacy policy also describes optional iCloud sync, opt-in analytics and biometric protection. Review these settings rather than assuming that local analysis means every optional feature is offline.
-If you share your phone, consider the device's own lock settings as well. Keep the privacy policy accessible so you can revisit what each option does.
-
-### 2. Make a quick mood check-in
-Choose the feeling that best describes your experience at that moment. You can stop there. The aim is to create a record you can understand later, not to find a perfect label or maintain a perfect streak.
-
-### 3. Add one sentence of context
-If you want more detail, write what was happening around the check-in. For example: “Finished a busy morning and finally took a quiet break.” A specific note often gives you more to revisit than a label alone.
-You can write a longer journal entry when you have more to say. ShadowART also includes reflection prompts and deeper journaling features, so short and long entries can coexist.
-
-### 4. Revisit your archive
-Use the calendar archive to look back over earlier entries. Compare your own notes and circumstances, rather than treating a single label or automated interpretation as a complete explanation. You might notice similar situations in several entries, or find that days you remembered as identical were actually different.
-
-### 5. Choose how much depth you want
-ShadowART includes content inspired by Jungian archetypes and guided reflection. You can explore those features if they interest you, or keep using the app for brief check-ins. The product page explains the free and Pro feature groups.
-
-### What does private mean here?
-On-device text analysis means the analysis is performed on your phone. Sync and optional analytics are separate choices explained in the privacy policy. Check their settings and the policy before deciding what information you want to record.
-
-### What should I expect from the results?
-A journal is a record for personal reflection. Automated text analysis and reflection prompts can give you another way to look at an entry, but they are not a professional psychological assessment. You remain the person who knows the context behind your words.
-
-### FAQ
-Q: Is there a private mood tracker for iPhone?
-A: Yes. Look for an app that processes entries on your device and explains its sync options. ShadowART analyzes journal text on the iPhone; check its privacy policy and settings for how backups and sync work.
-
-Q: Is a mood tracker the same as a journal?
-A: Not quite. A mood tracker records how you feel in seconds; a journal captures what happened and why. Combining a quick check-in with an optional note gives you both.
-
 ## How to Add Captions to Short Videos on iPhone
 URL: https://umay.dev/guides/add-captions-iphone-videos/
 
@@ -701,7 +664,7 @@ A: Nervousness raises arousal and the urge to finish quickly. Planned pauses and
 Q: Does speaking fast cause filler words?
 A: Often. Speaking faster leaves less time to plan the next sentence, which invites fillers such as "um" and "uh".
 
-## HomeKit Automation Not Working? 9 Fixes to Try
+## HomeKit Automations Not Working? 9 Fixes That Work
 URL: https://umay.dev/guides/homekit-automation-not-working/
 
 Why HomeKit automations stop running and how to fix them: home hub status, location access, accessory responses, time and condition settings, and running rules from a Mac instead.
@@ -818,7 +781,7 @@ A: Yes. Movement changes WiFi signals, and software can detect those changes. Ac
 Q: Do I need extra hardware for WiFi sensing?
 A: Not with Pulse Guard; it uses the Mac's built-in WiFi and Bluetooth.
 
-## How to See Bluetooth Devices Nearby on a Mac
+## How to See Nearby Bluetooth Devices on a Mac (3 Ways)
 URL: https://umay.dev/guides/see-bluetooth-devices-nearby-mac/
 
 Find nearby and connected Bluetooth devices on macOS using System Settings and System Information, and keep a list of known versus unknown devices around your Mac with Pulse Guard.
@@ -1332,7 +1295,7 @@ A: It depends on the look you want. Choose one that lets you adjust a filter's i
 Q: Can I add a film look to photos too?
 A: Yes. Cinegrade applies the same looks to photos and videos.
 
-## HomePod vs Apple TV as a HomeKit Home Hub: Which Is Better?
+## Apple TV 4K or HomePod: Which Should Be Your Home Hub?
 URL: https://umay.dev/guides/homepod-vs-apple-tv-home-hub/
 
 Compare HomePod, HomePod mini and Apple TV as HomeKit home hubs: Thread support, connection type, placement and reliability, plus what to do with more than one hub.
@@ -1506,7 +1469,7 @@ A: Yes. In Terminal, run pmset -g log and look for Wake entries with their times
 Q: How do I stop others using my Mac?
 A: Require a password immediately after sleep, lock the screen with Control-Command-Q, enable FileVault and give others a separate account.
 
-## Nash Equilibrium Explained Simply, With Examples
+## Nash Equilibrium: Simple Definition and Examples
 URL: https://umay.dev/guides/nash-equilibrium-explained/
 
 What a Nash equilibrium is in plain language, how to find one in a payoff table, examples from the Prisoner's Dilemma and everyday life, and why equilibrium is not always the best outcome.
@@ -1542,10 +1505,10 @@ A: No. In the Prisoner's Dilemma the equilibrium, both defecting, leaves both pl
 Q: Can a game have more than one Nash equilibrium?
 A: Yes. Coordination games, such as which side of the road to drive on, have several.
 
-## The Dictator Game Explained: Do People Share When They Don't Have To?
+## Dictator Game (Economics): Definition, Results and Examples
 URL: https://umay.dev/guides/dictator-game-explained/
 
-How the Dictator game works, how it differs from the Ultimatum game, what experiments typically find about giving, and what your own choice says about generosity.
+The Dictator game in behavioral economics: one player splits money and the other cannot refuse. What experiments find, how it differs from the Ultimatum game, and how to try it.
 
 In the Dictator game, one player receives an amount of money and decides how much, if anything, to give to a second player. The second player has no choice at all: whatever the dictator decides is final.
 
@@ -1624,10 +1587,167 @@ A: Use a fake call tool such as Brolled's to overlay an incoming-call screen wit
 Q: Are prank videos allowed on TikTok?
 A: Platforms restrict pranks that cause distress, danger or deception. Keep them clearly in fun and with everyone's consent, and check the platform's rules.
 
+## Home Hub Not Responding: Fix Apple TV and HomePod Hubs
+URL: https://umay.dev/guides/home-hub-not-responding/
+
+Why the Home app says your home hub is not responding and how to fix it on Apple TV and HomePod: network, sign-in, updates, restarts and choosing which hub is active.
+
+When the Home app shows your home hub as Not Responding, remote control and most automations stop working. The hub is an Apple TV or HomePod that has to stay online, signed in and up to date.
+
+### 1. See which hub has the problem
+Open the Home app → Home Settings → Home Hubs & Bridges. One hub is Connected (active), others are Standby. Note which one says Not Responding.
+
+### 2. Check power and network
+Make sure the device is on and connected. An Apple TV on Ethernet is the most stable. For HomePod, check it appears in the Home app and plays audio.
+
+### 3. Restart the hub
+Apple TV: Settings → System → Restart. HomePod: in the Home app, press and hold the HomePod, open its settings and choose Reset HomePod → Restart HomePod.
+
+### 4. Check the Apple Account
+The hub must be signed in to the same Apple Account as the home owner. On Apple TV, check Settings → Users and Accounts; HomePod uses the account of the iPhone that set it up.
+
+### 5. Update software
+Update tvOS, HomePod software and your iPhone. Mismatched versions are a common reason a hub drops out.
+
+### 6. Keep Apple TV awake for HomeKit
+Apple TV sleeps but keeps acting as a hub. If it often disappears, check it is not unplugged by a smart plug or power strip, and that its Wi-Fi signal is strong.
+
+### 7. Remove extra hubs if needed
+Several hubs should hand over automatically, but an old or rarely used device can cause trouble. Unplug a hub you no longer need and see whether the problem stops.
+
+### Still unreliable?
+A Mac that stays at home can run automations independently of the hub with Pulse Home. See also Apple TV or HomePod as a home hub and fixing accessories that show No Response.
+
+### FAQ
+Q: Why does my home hub say Not Responding?
+A: The Apple TV or HomePod acting as hub is offline, signed in to a different Apple Account, out of date, or has lost its network connection.
+
+Q: How do I restart my HomePod home hub?
+A: In the Home app, press and hold the HomePod, open its settings, choose Reset HomePod and then Restart HomePod.
+
+Q: Can I choose which home hub is active?
+A: Home picks the active hub automatically. You can influence it by removing or unplugging hubs you do not want to use.
+
+## Stag Hunt Game Explained: Cooperation, Risk and Trust
+URL: https://umay.dev/guides/stag-hunt-game-explained/
+
+The Stag Hunt game in game theory: two Nash equilibria, why players often choose the safe option, how it differs from the Prisoner's Dilemma, and real-life examples.
+
+The Stag Hunt is a coordination game based on a story by Jean-Jacques Rousseau. Two hunters can work together to catch a stag, a large reward that needs both of them, or each hunt a hare alone, a smaller but guaranteed reward.
+
+### The payoffs
+- Both hunt stag: big reward for both, for example 4 each.
+- Both hunt hare: small but safe, 2 each.
+- One hunts stag, the other hare: the stag hunter gets nothing (0), the hare hunter still gets 2.
+
+
+### Two Nash equilibria
+Both hunting stag is an equilibrium, and so is both hunting hare: in each case neither player gains by switching alone. Stag-stag pays more, but hare-hare is safer, because hunting stag is only worth it if you trust the other player to do the same. Read Nash equilibrium explained.
+
+### Stag Hunt vs. Prisoner's Dilemma
+In the Prisoner's Dilemma, betraying always pays more for the individual. In the Stag Hunt, cooperating is best if the other cooperates; the problem is trust, not temptation. That makes it a model of coordination and confidence rather than greed.
+
+### Real-life examples
+- Team projects where the big result needs everyone's effort.
+- Adopting a new standard or tool only if colleagues do too.
+- Countries joining an agreement that only works if others join.
+
+
+### What your choice says
+Choosing stag shows trust and appetite for shared gains; choosing hare shows caution. Neither is wrong: the right choice depends on how well you know the other player.
+Play classic game theory scenarios in MindType, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.
+
+### FAQ
+Q: What is the Stag Hunt game?
+A: A coordination game where two players can cooperate for a large reward or each take a smaller, safe reward alone.
+
+Q: What is the difference between the Stag Hunt and the Prisoner's Dilemma?
+A: In the Prisoner's Dilemma defecting always pays more individually. In the Stag Hunt cooperating is best if the other cooperates, so the issue is trust rather than temptation.
+
+Q: How many Nash equilibria does the Stag Hunt have?
+A: Two pure-strategy equilibria: both hunt stag, or both hunt hare.
+
+## Public Goods Game Explained: Free Riders and Cooperation
+URL: https://umay.dev/guides/public-goods-game-explained/
+
+How the Public Goods game works, why free riding is tempting, what experiments find about contributions over time and what punishment changes, with everyday examples.
+
+In the Public Goods game, each player in a group receives some money and decides how much to put into a shared pot. The pot is multiplied and split equally among everyone, whether they contributed or not.
+
+### An example
+Four players each get 10. Everything in the pot is doubled and shared equally. If everyone puts in 10, the pot is 80 and each gets 20. If you keep your 10 while the others put in theirs, the pot is 60, you get 15 from it plus your 10, so 25. Keeping your money pays more for you, but if everyone does that, each ends with only 10.
+
+### The free rider problem
+Because each player gains by contributing less while still sharing the pot, theory based only on self-interest predicts nobody contributes. That is the free rider problem behind many shared resources.
+
+### What experiments find
+People usually start by contributing a substantial share, often around half, but contributions tend to fall over repeated rounds as players see others free ride. When players can punish free riders, even at a cost to themselves, contributions often stay higher.
+
+### Everyday examples
+- Shared kitchens and office supplies.
+- Group assignments where one person does little.
+- Open-source software, public radio and community projects.
+- Household chores shared between partners or flatmates.
+
+
+### Related games
+The Prisoner's Dilemma is the two-player version of the same tension, and the Trust game looks at trust and reciprocity.
+Play classic game theory scenarios in MindType, a personality test for iPhone based on your decisions. Free to start, no email. It is for self-discovery and education, not a psychological assessment.
+
+### FAQ
+Q: What is the Public Goods game?
+A: A group game where each player decides how much to put into a shared pot that is multiplied and split equally, so everyone benefits from contributions but each gains by keeping their own money.
+
+Q: What is a free rider?
+A: Someone who benefits from a shared resource without contributing their fair share.
+
+Q: Why do contributions fall over time in the Public Goods game?
+A: Players who see others contribute little reduce their own contributions, so cooperation tends to decline unless there is a way to punish or reward.
+
+## How to Tell If Your Mac Has Been Remotely Accessed
+URL: https://umay.dev/guides/mac-remotely-accessed/
+
+Check Screen Sharing, Remote Login and Remote Management settings, look for remote-access apps and active connections, review login history and lock down your Mac.
+
+If you suspect someone has accessed your Mac remotely, start with the built-in sharing features, then look for remote-access apps and recent connections.
+
+### 1. Check sharing settings
+Open System Settings → General → Sharing. Screen Sharing, Remote Management, Remote Login and File Sharing should be off unless you turned them on yourself.
+
+### 2. Look for remote-access apps
+Check Applications and System Settings → General → Login Items & Extensions for remote desktop tools you did not install, such as TeamViewer, AnyDesk or similar. Also review System Settings → Privacy & Security → Screen & System Audio Recording and Accessibility: remote tools need these permissions.
+
+### 3. Check active network connections
+In Terminal, lsof -i -P | grep ESTABLISHED lists open connections and the apps that own them. Unknown apps with active connections deserve a closer look.
+
+### 4. Review login history
+In Terminal, last shows recent logins, including remote SSH sessions, which appear with a remote address. See also how to tell if someone used your Mac in person.
+
+### 5. Lock it down
+- Turn off sharing services you do not use.
+- Remove unknown apps and revoke their permissions.
+- Change your Mac and Apple Account passwords and turn on two-factor authentication.
+- Keep macOS updated and FileVault on.
+
+If you think sensitive accounts were exposed, change those passwords from a different, trusted device, and consider professional help.
+
+### Physical access is a risk too
+Pulse Guard alerts you when someone comes near your Mac while you are away, using WiFi signal changes and nearby Bluetooth devices, with no camera.
+
+### FAQ
+Q: How do I know if someone is remotely accessing my Mac?
+A: Check System Settings → General → Sharing for enabled remote services, look for unknown remote-access apps and permissions, and review active connections and login history in Terminal.
+
+Q: How do I turn off remote access on my Mac?
+A: In System Settings → General → Sharing, turn off Screen Sharing, Remote Management and Remote Login, and remove remote desktop apps you do not use.
+
+Q: Can someone access my Mac without me knowing?
+A: Only if remote access is enabled or a remote tool is installed and permitted. Reviewing sharing settings and Privacy & Security permissions shows what is allowed.
+
 # Brolled video formats
 
 ## Reddit Story Video Maker for iPhone
-URL: https://umay.dev/brolled/reddit-story-video-maker/
+URL: https://umay.dev/brolled/video-formats/#reddit-story-video-maker
 
 A Reddit story video pairs a written post with a voiceover, large synced subtitles and a looping background clip. Brolled's Reddit Story tool builds that format on iPhone: paste or write the story, pick a voice and a background, and export a 9:16 video without opening a timeline editor.
 
@@ -1659,7 +1779,7 @@ Q: Can I make Reddit story videos with AI voice?
 A: Yes. Brolled's Reddit Story tool adds an AI voiceover and synced subtitles to the story you paste or write.
 
 ## Fake Text Message Story Video Maker for iPhone
-URL: https://umay.dev/brolled/fake-text-message-video-maker/
+URL: https://umay.dev/brolled/video-formats/#fake-text-message-video-maker
 
 Text message story videos tell a story one chat bubble at a time. Brolled has two tools for the format: Texting Story builds a chat conversation from scratch, and Texting Story + Video layers the conversation over any video. Both include typing indicators, message bubbles and read receipts, with iMessage, WhatsApp, Telegram and WeChat styles.
 
@@ -1691,7 +1811,7 @@ Q: What is a texting story?
 A: A short video that tells a story through a chat conversation, revealed one message at a time, often with a voiceover and a twist at the end.
 
 ## Would You Rather Video Maker for TikTok & Shorts
-URL: https://umay.dev/brolled/would-you-rather-video-maker/
+URL: https://umay.dev/brolled/video-formats/#would-you-rather-video-maker
 
 Would You Rather videos show two choices, give viewers a few seconds to pick, then reveal what most people chose. Brolled's Would You Rather tool creates the layout, countdown timer and percentage reveal for you, so a full question series takes minutes instead of an editing session.
 
@@ -1752,7 +1872,7 @@ Q: Is this the same as removing background noise?
 A: No. Background Removal separates the person from the visual background. Removing background noise or music from the audio is a different task.
 
 ## AI Quiz Video Maker for iPhone
-URL: https://umay.dev/brolled/ai-quiz-video-maker/
+URL: https://umay.dev/brolled/video-formats/#ai-quiz-video-maker
 
 Quiz videos keep people watching because they want to check their answer. Brolled's AI Quiz Video tool generates questions on a topic, lays out A/B/C/D options, runs a countdown and reveals the correct answer, all in a vertical format for short video platforms.
 
@@ -1784,7 +1904,7 @@ Q: Can I use quiz videos on YouTube?
 A: Yes. The export is a vertical video suited to YouTube Shorts as well as TikTok and Reels.
 
 ## Tier List Maker for iPhone
-URL: https://umay.dev/brolled/tier-list-maker/
+URL: https://umay.dev/brolled/video-formats/#tier-list-maker
 
 A tier list ranks items into rows from S (best) to D (worst). Brolled's Tier List Maker lets you build one from photos on your iPhone and exports a clean 9:16 image sized for TikTok, Stories and Pinterest, with no desktop site or cropping needed.
 
@@ -1819,7 +1939,7 @@ Q: Can I make a tier list with text instead of pictures?
 A: Brolled's Tier List Maker is built around photos. For text-only lists, use an image of each item's name or a web tier list tool.
 
 ## Beat Sync Photo Video Maker for iPhone
-URL: https://umay.dev/brolled/beat-sync-video-maker/
+URL: https://umay.dev/brolled/video-formats/#beat-sync-video-maker
 
 Beat-synced edits cut to the next photo exactly on the beat. Doing that on a timeline means zooming into the waveform and trimming every clip. Brolled's Beat Sync tool uses taps instead: pick a song, add photos and tap along to the rhythm. Each tap becomes a cut point, and the photos are lined up automatically.
 
@@ -1848,7 +1968,7 @@ Q: Is there a beat sync video app for iPhone?
 A: Yes. Brolled's Beat Sync lets you tap the rhythm while a song plays and lines up photo transitions with your taps.
 
 ## Directed by Robert B. Weide Meme Maker for iPhone
-URL: https://umay.dev/brolled/directed-by-robert-b-weide-meme/
+URL: https://umay.dev/brolled/video-formats/#directed-by-robert-b-weide-meme
 
 The "Directed by Robert B. Weide" meme ends an awkward or unlucky moment with a freeze frame, the director credit from Curb Your Enthusiasm and its theme music. Brolled adds that ending to your own clip in a few taps, so you do not need to hunt for the template, font and audio separately.
 
@@ -1880,7 +2000,7 @@ Q: What is the song in the Robert B. Weide meme?
 A: It is the Curb Your Enthusiasm theme, "Frolic" by Luciano Michelini.
 
 ## "A Few Moments Later" Time Card Maker for iPhone
-URL: https://umay.dev/brolled/a-few-moments-later-meme/
+URL: https://umay.dev/brolled/video-formats/#a-few-moments-later-meme
 
 Time cards like "A Few Moments Later" or "2 Hours Later" are a quick way to skip time for comic effect. Brolled's A Few Moments Later tool inserts cartoon-style title cards between scenes of your video, with the familiar look and narration style viewers recognise instantly.
 
@@ -1906,7 +2026,7 @@ Q: What does it export?
 A: A vertical video for TikTok, Reels and Shorts.
 
 ## Add Meme Sound Effects to Videos on iPhone
-URL: https://umay.dev/brolled/meme-sound-effects-on-video/
+URL: https://umay.dev/brolled/video-formats/#meme-sound-effects-on-video
 
 A well-timed sound effect turns an ordinary clip into a meme. Brolled's Meme Sound on Video tool includes more than 100 meme sounds, including the vine boom, sad violin and bruh, and lets you drop each one at the exact moment it should land.
 
@@ -1932,7 +2052,7 @@ Q: Does it work for Reels and Shorts?
 A: Yes. Brolled exports vertical video for TikTok, Reels and YouTube Shorts.
 
 ## Split Screen Reaction Video Maker for iPhone
-URL: https://umay.dev/brolled/split-screen-reaction-video/
+URL: https://umay.dev/brolled/video-formats/#split-screen-reaction-video
 
 Split screen videos show two clips at once: the original and your reaction, or two things side by side for comparison. Brolled's Split Screen Reaction tool arranges both clips in a single vertical frame so you can make reaction and comparison content directly on iPhone.
 
@@ -1961,7 +2081,7 @@ Q: Can I make a split screen video on iPhone without iMovie?
 A: Yes. Brolled's Split Screen Reaction tool places two clips in one vertical frame and exports a video ready for TikTok, Reels and Shorts.
 
 ## Lyric Video Maker for iPhone
-URL: https://umay.dev/brolled/lyric-video-maker/
+URL: https://umay.dev/brolled/video-formats/#lyric-video-maker
 
 Lyric videos put the words of a song on screen as it plays. Brolled's Lyric Video Maker adds animated lyrics on top of your own video, which is useful for musicians promoting a track, cover artists and fan edits.
 
@@ -1990,7 +2110,7 @@ Q: Is there a free lyric video maker app?
 A: Brolled includes Lyric Video Maker in the free download, with 3 free credits. Free exports are SD with a watermark.
 
 ## Top 5 Ranking Video Maker for iPhone
-URL: https://umay.dev/brolled/top-5-ranking-video-maker/
+URL: https://umay.dev/brolled/video-formats/#top-5-ranking-video-maker
 
 Top 5 videos count down from number five to number one, so viewers stay until the end to see the winner. Brolled's Top 5 Ranking tool takes five clips and builds the countdown layout for you.
 

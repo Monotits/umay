@@ -1,7 +1,7 @@
 {
   "about/index.html": {
-    "sha256": "e9a4cf3ef8b7927ebc0d6033ac0ff31eca73dac54ed31623ac4441340a1fe6cc",
-    "lastmod": "2026-12-14"
+    "sha256": "bebc9b41000f3aef6f045e384efcc34c636254bcb42354b1b731fa8a0e7aa596",
+    "lastmod": "2026-12-15"
   },
   "blog/building-the-ultimate-meme-maker.html": {
     "sha256": "592fa8406ddf23a4cf2431a6ef7cb1fd870d1db93879f0fd5fab2eff1243f61f",
@@ -31,77 +31,33 @@
     "sha256": "35a501ef4987b54197639780c92b2b3a6c6f091542a9b4d43af738605afb8341",
     "lastmod": "2026-11-12"
   },
-  "brolled/a-few-moments-later-meme/index.html": {
-    "sha256": "e3df288ba4d8eba03fd69ed83052590fcacaec022dad0ccee81a6e85c3a0dc54",
-    "lastmod": "2026-11-12"
-  },
   "brolled/add-gifs-stickers-to-video/index.html": {
-    "sha256": "95cfce38a7f9044fa2d921425896476f7c311fffe19cc9e6f0ed36d6edc5d765",
-    "lastmod": "2026-11-21"
-  },
-  "brolled/ai-quiz-video-maker/index.html": {
-    "sha256": "2c87522c66dbe7e4dca054208093ddb5cf9915ce6d4e27dd95fb352f56345a5c",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/beat-sync-video-maker/index.html": {
-    "sha256": "2aa56a3a5a87ea78a6bcff4da2c570c34553233b5f85e982efec67bec31a2d76",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/directed-by-robert-b-weide-meme/index.html": {
-    "sha256": "e5d572c61a812ec48a57ac6c40e635b58427cb789f32b3ab52c6fd6855263e51",
-    "lastmod": "2026-11-12"
+    "sha256": "e81042b46bd6d80e677b0731ff4ecac33d605b5af6a77e049e8267f3b50e5650",
+    "lastmod": "2026-12-15"
   },
   "brolled/fake-call-video-maker/index.html": {
-    "sha256": "e8f1fa0e912994ee49826d570c25dcdd13051eab1e37abf57a762eb01661a336",
-    "lastmod": "2026-11-21"
+    "sha256": "ecd4560aa8b43717fb6f782daae30560274bc6fd1d94f92cf0129d580cafc0b6",
+    "lastmod": "2026-12-15"
   },
   "brolled/fake-notification-video-maker/index.html": {
-    "sha256": "b4574ce817f4a0c71e5fb70e50c21c7ccfe31f52cf839058f5b1833a3aad76b9",
-    "lastmod": "2026-11-21"
-  },
-  "brolled/fake-text-message-video-maker/index.html": {
-    "sha256": "3a6db6ad326d5d60ce9668c13e39a99ff67100a8dff144e7f625cca0f41ac6ec",
-    "lastmod": "2026-11-12"
+    "sha256": "254b2da49bd3e0f00922ab7f3490aab85658ef826f60f02c1adb1c2516caa643",
+    "lastmod": "2026-12-15"
   },
   "brolled/index.html": {
-    "sha256": "86c07a24416f78f17f5bb759de113df7e38c648fd52b0a47fbeb9533dafda02e",
-    "lastmod": "2026-11-30"
-  },
-  "brolled/lyric-video-maker/index.html": {
-    "sha256": "307673ac705ab3aecf102d91ae27c631389d474b939c432f73528b1c6c2ff01b",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/meme-sound-effects-on-video/index.html": {
-    "sha256": "f24a7615554cc18557899f3ece96da86a9a05ce28029cd05045981c85f19d9c7",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/reddit-story-video-maker/index.html": {
-    "sha256": "c94024acce18dee3da014fbe7761591e3e936b6db9e2f1b9e6df55e85f6d27fa",
-    "lastmod": "2026-11-12"
+    "sha256": "5861efd7d33c6ca6f4e497e0b4b103c71937e743f19a9c8db508c37082a83ecf",
+    "lastmod": "2026-12-15"
   },
   "brolled/remove-video-background-iphone/index.html": {
-    "sha256": "373954d9394bb838d10008e9e1b4faf4e0cd3fbce5328ebd5c634a15487630df",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/split-screen-reaction-video/index.html": {
-    "sha256": "bff86fb340a9ead16fae52fbf9da11a7b0b343e089ad7f9ae63beeac51c367a1",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/tier-list-maker/index.html": {
-    "sha256": "e70d73a561174e5d8ef09954893c3f06222360dbd0957bc93e30de8b6420d973",
-    "lastmod": "2026-11-12"
-  },
-  "brolled/top-5-ranking-video-maker/index.html": {
-    "sha256": "2e1ea3c3dc9d93ff06cd54e9a08fbc77ca25693caa5953f8c8bbd1cce6dd9e16",
-    "lastmod": "2026-11-12"
+    "sha256": "acff77326c274c059a772873a26d74afc9e0a4066d780cbe293a9aedea9a4f5d",
+    "lastmod": "2026-12-15"
   },
   "brolled/tweet-comment-on-video/index.html": {
-    "sha256": "de41f5a48bdfe3d7381b3256c4a9e73ed9895d068ee6e9af8b7e1decbf4f9d7d",
-    "lastmod": "2026-11-21"
+    "sha256": "89bb862a5106b1a1c9c195a61cbb2e0c471cc367a0995deac03d448450a92283",
+    "lastmod": "2026-12-15"
   },
-  "brolled/would-you-rather-video-maker/index.html": {
-    "sha256": "ea1affcd4b71aa3e68686700681b0e5ef95ec733953aafe9e386abf28c5079de",
-    "lastmod": "2026-11-12"
+  "brolled/video-formats/index.html": {
+    "sha256": "4be4875907faedf35ccda70c132a4babecfa72f51bf965b698d578e3ef6997fb",
+    "lastmod": "2026-12-15"
   },
   "cinegradeapp/index.html": {
     "sha256": "cb7cf0d8f0bf18bbae93724173e7e7ced46b0b7cf3a6117485d38737f0dbadd3",
@@ -136,12 +92,16 @@
     "lastmod": "2026-11-21"
   },
   "guides/dictator-game-explained/index.html": {
-    "sha256": "644339c30501b77ca354b75ca6523508187b4b299de2a9de67dfc951004855e6",
-    "lastmod": "2026-11-30"
+    "sha256": "fe43ae702aefb7fff9f250f75a1286647f441869a24c52e9c32dad22776201dc",
+    "lastmod": "2026-12-15"
   },
   "guides/film-look-iphone-video/index.html": {
     "sha256": "db7bd8cec980814bd862a9dbdab79f3a4bc013701fa107f69e9e0836b4215e75",
     "lastmod": "2026-11-21"
+  },
+  "guides/home-hub-not-responding/index.html": {
+    "sha256": "766703dbbb7ebacf89ed252a97c83707aa7a9737396e6209a3438975d4ec1485",
+    "lastmod": "2026-12-15"
   },
   "guides/home-security-without-camera/index.html": {
     "sha256": "ee3af48a02404e14a3ee8fdb678a60dc1b014eadfffcd3875bb540b202557896",
@@ -156,44 +116,48 @@
     "lastmod": "2026-11-30"
   },
   "guides/homekit-automation-not-working/index.html": {
-    "sha256": "c8bf8530681166867c345a9cbd218a00255fc07120542b6716fa71d3a07209a3",
-    "lastmod": "2026-11-21"
+    "sha256": "f06d7dc1f6b4a0d2dc330085649da0c7f84d0b565f16bf110230a1a4a4debca3",
+    "lastmod": "2026-12-15"
   },
   "guides/homekit-no-response-fix/index.html": {
     "sha256": "e9c609d006f7a7d1f0cebc96c3977f85633036895a26839d5d6ffa03478c2529",
     "lastmod": "2026-11-30"
   },
   "guides/homepod-vs-apple-tv-home-hub/index.html": {
-    "sha256": "ec0fc5023c6b102d10a9190e4d47705699ef73a8503711fdc4186ba474d95056",
-    "lastmod": "2026-11-30"
+    "sha256": "5890b44159c80b7be582c132ded88b93062055ed51c74dae15bc49e94d3595d0",
+    "lastmod": "2026-12-15"
   },
   "guides/index.html": {
-    "sha256": "258d6563c3f0832da4ee9970c3396fe4849c6fdaa29e1c4aac6d3f47dc635943",
-    "lastmod": "2026-11-30"
+    "sha256": "bf7f5a43a797e4500f88a994f2a8c289f54bb326797b48628ccc5a72f5dae6d5",
+    "lastmod": "2026-12-15"
   },
   "guides/mac-homekit-hub/index.html": {
     "sha256": "66bc8cb1f75aaf6ffbebc20481e71237fed56b5d84e8815718499f73452ecc09",
     "lastmod": "2026-11-30"
   },
+  "guides/mac-remotely-accessed/index.html": {
+    "sha256": "f1d86b8dc365dd605a1dad0c8bd6c5c4a74f340aed424cafd17fc52ebb6d0e82",
+    "lastmod": "2026-12-15"
+  },
   "guides/nash-equilibrium-explained/index.html": {
-    "sha256": "27b3ee7f990600b37f6ecbd9bb4394d5e4fc29cd024f4315f2f13e8be46ef722",
-    "lastmod": "2026-11-30"
+    "sha256": "11982c64ffdb8bc03bccd3ef5224e3416dde16516cbd1edd28fe201d4d929a97",
+    "lastmod": "2026-12-15"
   },
   "guides/personality-test-without-email/index.html": {
     "sha256": "350e087dbd14bdff2715cf31e94e99e1062fdba9d8e7d0c9410158bd9f7e4201",
     "lastmod": "2026-11-21"
   },
   "guides/prank-video-ideas/index.html": {
-    "sha256": "7c7902f2ff1666fe6e1ef9d404bc549493569e24bd266f4bece00f89d7674e71",
-    "lastmod": "2026-11-30"
+    "sha256": "bde68c68b34ab03e8c6a908aebd1573351f479e3ed758e71a80c2a64c993d61d",
+    "lastmod": "2026-12-15"
   },
   "guides/prisoners-dilemma-explained/index.html": {
     "sha256": "69418ee4ae300268673cd194341193c4aab2964efc452bd7e15694784a39f9a5",
     "lastmod": "2026-11-21"
   },
-  "guides/private-mood-tracking-iphone/index.html": {
-    "sha256": "a46ad526a28b9a61d083ee3200c67734e0b034001ffe83fd7da7a69d969ba14f",
-    "lastmod": "2026-11-21"
+  "guides/public-goods-game-explained/index.html": {
+    "sha256": "f61e96c042cb28d3d6934bfd90be93f8d05fe7d638e18ae1777bd20d52a0b3fc",
+    "lastmod": "2026-12-15"
   },
   "guides/reduce-filler-words/index.html": {
     "sha256": "fc0e435c6472117503d27b9dd9fa68be793beb7a1754f5ed7ef2acf6c3ddb9d8",
@@ -204,8 +168,8 @@
     "lastmod": "2026-11-21"
   },
   "guides/see-bluetooth-devices-nearby-mac/index.html": {
-    "sha256": "df6d7717130269b6e43dc9b5a00047cff278263e0b8c3823335d2077e101c151",
-    "lastmod": "2026-11-21"
+    "sha256": "5fe65336d68319096d8bb7f6ba355d8fd1353f5ec972e96e352732d3f19ae689",
+    "lastmod": "2026-12-15"
   },
   "guides/shadow-work-prompts-beginners/index.html": {
     "sha256": "d5d5a1f307b8edad49576ab09f6a3ce2929c509f8361257c31c152f274e3fd3b",
@@ -218,6 +182,10 @@
   "guides/sound-more-confident-speaking/index.html": {
     "sha256": "25a2cb48376f6ff7773447cee40ec0a8709e6ad32c93dc317d3b730a4546a888",
     "lastmod": "2026-11-21"
+  },
+  "guides/stag-hunt-game-explained/index.html": {
+    "sha256": "82884e45921c4d74630bce38c4d681e7d7e606f948dadf371410b74ca059c3d5",
+    "lastmod": "2026-12-15"
   },
   "guides/stop-missing-family-events/index.html": {
     "sha256": "79c815810a9651b6d193600e636eb5bf0e5983b44edb181991cc7d1e6082425a",
@@ -264,24 +232,24 @@
     "lastmod": "2026-12-14"
   },
   "index.html": {
-    "sha256": "7628b78d46663ec5cc2f87968f379f3daa124e62c9fefc69218129983da872d1",
-    "lastmod": "2026-12-14"
+    "sha256": "f797bca85b28aeb8da677d74c6a25f233b104f5f5bdc68e841c1ca1b5c9e0fc5",
+    "lastmod": "2026-12-15"
   },
   "mindtype/index.html": {
-    "sha256": "8e34161abf6ba12e3ba77c20bdbe4c20c5ff97a19b6a8d9f65713474e473397d",
-    "lastmod": "2026-11-30"
+    "sha256": "246065328f38b7673a5ae7ac45ff797f5ff9b382ddde08b334107bedd24ecefc",
+    "lastmod": "2026-12-15"
   },
   "pulseguard/index.html": {
-    "sha256": "2ee6bad99c7bc1b3f41dd94f72f97606511603cf5c63a2c1c556b735abfa610f",
-    "lastmod": "2026-11-30"
+    "sha256": "35cfd724a30e9ce80278a293b1967ef3bf9eb700a5a97833f8bbdcd544fc77aa",
+    "lastmod": "2026-12-15"
   },
   "pulsehome/index.html": {
-    "sha256": "48eeac5f7c5b8938e0845751d7008257a9a600fc63837429e4bf02425065b078",
-    "lastmod": "2026-11-30"
+    "sha256": "1b8f7522dc27aa9e24c9896978232ff9681ffb6782810e552eea1a4bfbaa7b85",
+    "lastmod": "2026-12-15"
   },
   "shadowart/index.html": {
-    "sha256": "7485f37716f5910b63a6f4484a79ae2039767e3ac4f49c62f9b26f689be1da66",
-    "lastmod": "2026-11-21"
+    "sha256": "e663325f5ba0ac2dfa195df12f45cc7f30aba1779826ac2e669cadf90efae1dc",
+    "lastmod": "2026-12-15"
   },
   "supplab/index.html": {
     "sha256": "2454f1811655575825c8d3a47b227fefe25e315248b6442b676dfe6f660936a9",

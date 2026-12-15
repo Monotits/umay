@@ -161,6 +161,8 @@ for product in products:
     if BASE + '/' + product['slug'] + '/' not in llms:
         errors.append(f'llms.txt lacks {product["slug"]}')
 for tool in json.loads((ROOT / 'content/seo/tools.json').read_text()):
+    if tool.get('merged'):
+        continue
     if BASE + '/brolled/' + tool['slug'] + '/' not in urls:
         errors.append('Tool page absent from sitemap: ' + tool['slug'])
 site = json.loads((ROOT / 'content/seo/site.json').read_text())
